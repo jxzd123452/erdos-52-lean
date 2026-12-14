@@ -1,5 +1,7 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers
 public import OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.FiniteGeneration
 public import OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Duality
@@ -107,6 +109,7 @@ theorem stock [Finite S] {A : Alpha K S} (hf : A.Finite)
       Submonoid.closure_le.mpr Set.inter_subset_right,
       c, fun n x hx => g (ofAdd n, x) (words_iff.mp hx)⟩
     have f := fs.inter_of_left (P.bank b)
+    apply Submonoid.isMulFG_iff.mpr
     exact ⟨f.toFinset, by rw [f.coe_toFinset]; rfl⟩
   · rintro _ ⟨⟨n,x⟩, ⟨hx, hn⟩, rfl⟩
     obtain ⟨c, h⟩ := (hb n x hx).liquid
@@ -135,7 +138,7 @@ theorem withdraw {M : Submonoid (GradedTensor K S)}
       (∀ n x, (n,x) ∈ B → ∀ i, P.price i x ≤ n * b i) ∧
       ∀ n x j, issues M n x j → 0 ≤ j → x ∈ Words B n := by
   let w : GradedTensor K S →* _ := MonoidHom.snd _ _
-  obtain ⟨s, hs⟩ := fg_cut w fg
+  obtain ⟨s, hs⟩ := Submonoid.isMulFG_iff.mp (fg_cut w fg)
   let B : Alpha K S := (fun t => (toAdd t.1.1, t.1.2)) '' (s : Set (GradedTensor K S))
   have good (t) (ht : t ∈ (s : Set (GradedTensor K S))) :
       t ∈ P.bank b ∧ 0 ≤ toAdd t.2 := by

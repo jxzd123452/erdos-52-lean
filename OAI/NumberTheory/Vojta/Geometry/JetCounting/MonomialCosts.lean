@@ -1,7 +1,10 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials
 public import Mathlib.RingTheory.Finiteness.Subalgebra
+public import Mathlib.RingTheory.Finiteness.Basic
 
 /-! Basic coefficient-cost API. -/
 

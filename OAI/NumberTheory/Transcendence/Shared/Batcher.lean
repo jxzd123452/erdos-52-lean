@@ -1,5 +1,7 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import Mathlib.Data.Fin.Tuple.Basic
 public import Mathlib.Order.MinMax
 public import Mathlib.Data.List.OfFn
@@ -410,12 +412,12 @@ section Routing
 def partner (j x : ℕ) : ℕ := x ^^^ 2 ^ j
 
 @[simp] theorem partner_partner (j x : ℕ) : partner j (partner j x) = x :=
-  Nat.xor_xor_cancel_right x (2 ^ j)
+  by simp [partner, Nat.xor_assoc]
 
 theorem partner_ne (j x : ℕ) : partner j x ≠ x := by
   intro heq
   have h := congrArg (fun y ↦ x ^^^ y) heq
-  simp [partner] at h
+  simp [partner, ← Nat.xor_assoc] at h
 
 /-- A comparator partner is a valid position in the same power-of-two array. -/
 theorem partner_lt {b j x : ℕ} (hx : x < 2 ^ b) (hj : j < b) : partner j x < 2 ^ b :=

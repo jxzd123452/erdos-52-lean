@@ -1,5 +1,7 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Fintype.Option
@@ -28,7 +30,7 @@ def cut (w : M →* Multiplicative ℤ) (P : Submonoid M) : Submonoid M where
 /-- Gordan's lemma, here with a single inequality. -/
 theorem fg_cut (w : M →* Multiplicative ℤ) {P : Submonoid M} (hP : P.FG) :
     (cut w P).FG := by
-  obtain ⟨s, rfl⟩ := hP
+  obtain ⟨s, rfl⟩ := Submonoid.isMulFG_iff.mp hP
   -- Use multiplicity vectors on s plus a slot for leftover weight.
   let G := Multiplicative (Option s → ℕ)
   have : WellQuasiOrderedLE G := inferInstanceAs (WellQuasiOrderedLE (Option s → ℕ))

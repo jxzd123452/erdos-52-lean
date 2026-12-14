@@ -1,6 +1,9 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import Mathlib.Topology.Spectral.Basic
+import Mathlib.Topology.WithTopology
 
 public import Mathlib.Topology.Spectral.ConstructibleTopology
 

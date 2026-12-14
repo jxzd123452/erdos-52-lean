@@ -14,12 +14,12 @@ leanOptions = {autoImplicit = false}
 [[lean_lib]]
 name = "SumProduct"
 roots = ["V9Foundations","V9Entropy","V9","GenericPort","LogFrame","OperatorStage","ChartDet","PrimePlace","ChartPayment","GenericField","Representatives","RepChart","GeometricUpper","Laurent","Fresh","FreshRows","RowHeight","GreedyBasis","RowFlag","ShortJets","JetSystem","RecoveryLayer","RowRecovery","FlagChart","ArithmeticBound","SharedCharge","MaskBudget","Scene","LayerCost","CoverScale","PrimeCover","Answer"]
-leanOptions = {relaxedAutoImplicit = false, maxSynthPendingDepth = 3}
+leanOptions = {relaxedAutoImplicit = false, maxSynthPendingDepth = 3, warningAsError = true}
 
 [[lean_lib]]
 name = "Review"
 roots = ["Problem", "Review"]
-leanOptions = {relaxedAutoImplicit = false, maxSynthPendingDepth = 3}
+leanOptions = {relaxedAutoImplicit = false, maxSynthPendingDepth = 3, warningAsError = true}
 
 [[lean_lib]]
 name = "Challenge"
@@ -28,3 +28,4 @@ roots = ["Challenge"]
 [[lean_lib]]
 name = "Solution"
 roots = ["Solution"]
+leanOptions = {warningAsError = true}

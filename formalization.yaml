@@ -60,7 +60,7 @@ related_formalizations:
     note: "This branch ports the v11 proof to the Lean module system and the Palomar submission layout."
   - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean"
     relationship: "builds-on"
-    note: "Source of the OAI dependency tree, including the arithmetic Jacobian results. See OPENAI-SOURCES.txt and OPENAI-LICENSE.txt."
+    note: "Source of the OAI dependency tree, including the arithmetic Jacobian results. See OPENAI-SOURCES.txt, OPENAI-LICENSE.txt and PORT.md for the original blobs, licence and local changes."
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean"
     relationship: "other"
     note: "Related formulation of the target. The Challenge states the inequality with explicit Cartesian-product images."

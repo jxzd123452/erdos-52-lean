@@ -1,5 +1,7 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import OAI.NumberTheory.Vojta.Geometry.LogDifferential.FieldTower
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.Algebra.BigOperators.Field
@@ -382,7 +384,7 @@ theorem eliminate (f : M →ₗ[O] Ω[K⁄k]) (hf : ∀ x, f (l x) = dlog k x)
   obtain ⟨t, _, c, hc⟩ := (Submodule.mem_span_image_iff_exists_fun O).mp hm
   let S := Submodule.span O (Set.range (fun y => l (algebraMap E K y)))
   refine induction_on_adjoin_finset t
-    (fun F : IntermediateField E K => m ∈ Submodule.span O (l '' (F : Set K)) → m ∈ S)
+    (motive := fun F : IntermediateField E K => m ∈ Submodule.span O (l '' (F : Set K)) → m ∈ S)
     ?_ ?_ ?_
   · apply Submodule.span_mono
     rintro _ ⟨x, hx, rfl⟩

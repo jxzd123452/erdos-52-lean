@@ -1,6 +1,6 @@
 OpenAI math, commit 0a7d702ba75db81ba09de7600adeefcd637588c1
 https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
-Unmodified upstream modules. Git blob SHA-1 followed by the relative path under lean/.
+Upstream Git blob SHA-1 followed by the relative path under lean/. See PORT.md for changes made on this branch.
 00177a3b3f7a0139f6afbce57400cadd566fbf66  OAI/NumberTheory/ABC/Rational/BaseBounds.lean
 00470a81b60e917dd973792155958d56d7a1db24  OAI/NumberTheory/ABC/HeightPrice/Patched.lean
 008224bc6e7afc0a7445486e7962359aaa71b63f  OAI/NumberTheory/Transcendence/MatrixApprox/Factor.lean

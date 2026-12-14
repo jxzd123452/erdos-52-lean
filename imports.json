@@ -53,7 +53,7 @@
   ],
   "GreedyBasis": [
     "FreshRows",
-    "Mathlib.Data.Prod.Lex",
+    "Mathlib.Order.Prod.Lex.Basic",
     "Mathlib.RingTheory.Derivation.Lie"
   ],
   "JetSystem": [
@@ -1575,6 +1575,7 @@
   ],
   "OAI.NumberTheory.Transcendence.Geo.Spectral.Basic": [
     "Mathlib.Topology.Spectral.Basic",
+    "Mathlib.Topology.WithTopology",
     "Mathlib.Topology.Spectral.ConstructibleTopology"
   ],
   "OAI.NumberTheory.Transcendence.Groups.MatrixField": [
@@ -2127,6 +2128,7 @@
     "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork",
     "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic",
     "Mathlib.Data.Prod.Lex",
+    "Mathlib.Data.Finset.Max",
     "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
   ],
   "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec": [
@@ -2900,7 +2902,8 @@
   ],
   "OAI.NumberTheory.Vojta.Geometry.JetCounting.MonomialCosts": [
     "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials",
-    "Mathlib.RingTheory.Finiteness.Subalgebra"
+    "Mathlib.RingTheory.Finiteness.Subalgebra",
+    "Mathlib.RingTheory.Finiteness.Basic"
   ],
   "OAI.NumberTheory.Vojta.Geometry.JetCounting.SimplexConcentration": [
     "OAI.NumberTheory.Vojta.Geometry.JetCounting.Deviation",

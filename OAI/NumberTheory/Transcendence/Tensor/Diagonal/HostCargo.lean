@@ -1,8 +1,11 @@
 module
 
+/- Ported for Lean 4.35 and its Mathlib release in the Erdős 52 Palomar branch. -/
+
 public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork
 public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic
 public import Mathlib.Data.Prod.Lex
+public import Mathlib.Data.Finset.Max
 import OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound
 
 /-!

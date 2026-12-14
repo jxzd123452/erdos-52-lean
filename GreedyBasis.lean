@@ -1,7 +1,7 @@
 module
 
 public import FreshRows
-public import Mathlib.Data.Prod.Lex
+public import Mathlib.Order.Prod.Lex.Basic
 public import Mathlib.RingTheory.Derivation.Lie
 
 @[expose] public section
