@@ -1,5 +1,9 @@
-import LayerCost
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+module
+
+public import LayerCost
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

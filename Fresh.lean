@@ -1,6 +1,10 @@
-import GenericField
-import Representatives
-import Mathlib.RingTheory.Algebraic.Cardinality
+module
+
+public import GenericField
+public import Representatives
+public import Mathlib.RingTheory.Algebraic.Cardinality
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

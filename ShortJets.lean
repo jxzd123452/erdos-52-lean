@@ -1,6 +1,10 @@
-import RowFlag
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian
+module
+
+public import RowFlag
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

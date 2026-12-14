@@ -1,7 +1,11 @@
-import GenericPort
-import OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian
-import OAI.NumberTheory.Transcendence.Fields.Kaehler
-import Mathlib.LinearAlgebra.Matrix.Adjugate
+module
+
+public import GenericPort
+public import OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian
+public import OAI.NumberTheory.Transcendence.Fields.Kaehler
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

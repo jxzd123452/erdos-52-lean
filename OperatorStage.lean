@@ -1,4 +1,8 @@
-import LogFrame
+module
+
+public import LogFrame
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

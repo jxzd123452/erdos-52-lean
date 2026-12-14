@@ -1,4 +1,8 @@
-import ArithmeticBound
+module
+
+public import ArithmeticBound
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

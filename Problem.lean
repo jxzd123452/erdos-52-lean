@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Group.Pointwise.Finset.Basic
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Mathlib.Algebra.Group.Pointwise.Finset.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+@[expose] public section
 
 /-! Two independent descriptions of the integer problem. This module imports
 only Mathlib and does not use the namespaces or instances from the proof. -/

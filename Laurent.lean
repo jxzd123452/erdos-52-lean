@@ -1,6 +1,10 @@
-import GeometricUpper
-import OAI.NumberTheory.Vojta.Geometry.Boundary.TruncatedCosts
-import OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerBound
+module
+
+public import GeometricUpper
+public import OAI.NumberTheory.Vojta.Geometry.Boundary.TruncatedCosts
+public import OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerBound
+
+@[expose] public section
 
 /-! The common-prime-support hyperplane bound is the sole remaining
 mathematical hypothesis of the integer sum–product theorem below. -/

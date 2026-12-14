@@ -1,4 +1,8 @@
-import Fresh
+module
+
+public import Fresh
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

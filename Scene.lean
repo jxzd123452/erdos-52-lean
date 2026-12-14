@@ -1,6 +1,10 @@
-import FlagChart
-import MaskBudget
-import RowHeight
+module
+
+public import FlagChart
+public import MaskBudget
+public import RowHeight
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

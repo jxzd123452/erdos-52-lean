@@ -1,4 +1,8 @@
-import JetSystem
+module
+
+public import JetSystem
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

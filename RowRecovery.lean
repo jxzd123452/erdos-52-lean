@@ -1,4 +1,8 @@
-import RecoveryLayer
+module
+
+public import RecoveryLayer
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

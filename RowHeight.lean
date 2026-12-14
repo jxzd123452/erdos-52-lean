@@ -1,5 +1,9 @@
-import FreshRows
-import Mathlib.Algebra.GCDMonoid.FinsetLemmas
+module
+
+public import FreshRows
+public import Mathlib.Algebra.GCDMonoid.FinsetLemmas
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

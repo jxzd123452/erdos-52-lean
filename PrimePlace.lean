@@ -1,5 +1,9 @@
-import ChartDet
-import OAI.NumberTheory.Transcendence.Arith.Place.Padic
+module
+
+public import ChartDet
+public import OAI.NumberTheory.Transcendence.Arith.Place.Padic
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

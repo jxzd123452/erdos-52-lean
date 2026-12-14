@@ -1,5 +1,9 @@
-import Problem
-import Answer
+module
+
+public import Problem
+public import Answer
+
+@[expose] public section
 
 /-! The target is defined and elaborated in a Mathlib-only module before
 the proof is imported. Both statements include the empty set. -/

@@ -1,4 +1,8 @@
-import ShortJets
+module
+
+public import ShortJets
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

@@ -1,4 +1,8 @@
-import Scene
+module
+
+public import Scene
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

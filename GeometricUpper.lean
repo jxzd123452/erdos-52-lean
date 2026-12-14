@@ -1,5 +1,9 @@
-import GenericField
-import RepChart
+module
+
+public import GenericField
+public import RepChart
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

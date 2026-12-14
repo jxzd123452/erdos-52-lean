@@ -1,6 +1,10 @@
-import FreshRows
-import Mathlib.Data.Prod.Lex
-import Mathlib.RingTheory.Derivation.Lie
+module
+
+public import FreshRows
+public import Mathlib.Data.Prod.Lex
+public import Mathlib.RingTheory.Derivation.Lie
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

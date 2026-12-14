@@ -1,5 +1,9 @@
-import Representatives
-import ChartPayment
+module
+
+public import Representatives
+public import ChartPayment
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

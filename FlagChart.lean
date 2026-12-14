@@ -1,4 +1,8 @@
-import RowRecovery
+module
+
+public import RowRecovery
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

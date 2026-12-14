@@ -1,4 +1,8 @@
-import SharedCharge
+module
+
+public import SharedCharge
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

@@ -1,4 +1,8 @@
-import PrimePlace
+module
+
+public import PrimePlace
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

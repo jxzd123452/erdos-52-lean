@@ -1,5 +1,9 @@
-import LogFrame
-import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations
+module
+
+public import LogFrame
+public import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

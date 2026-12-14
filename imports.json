@@ -11,6 +11,10 @@
     "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Isometry",
     "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.BoundedDegree"
   ],
+  "Challenge": [
+    "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
   "ChartDet": [
     "OperatorStage"
   ],
@@ -3141,7 +3145,17 @@
     "Mathlib.LinearAlgebra.Dual.Lemmas",
     "OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian"
   ],
+  "Solution": [
+    "Problem",
+    "Answer"
+  ],
   "V9": [
+    "V9Entropy"
+  ],
+  "V9Entropy": [
+    "V9Foundations"
+  ],
+  "V9Foundations": [
     "Mathlib.Data.Finset.Card",
     "Mathlib.Data.Finset.Image",
     "Mathlib.Data.Finset.Lattice.Fold",

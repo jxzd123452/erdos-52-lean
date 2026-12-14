@@ -1,4 +1,8 @@
-import OperatorStage
+module
+
+public import OperatorStage
+
+@[expose] public section
 
 open Finset Filter OAI.NumberTheory.Vojta.Geometry
 open scoped BigOperators Classical

@@ -1,10 +1,14 @@
-import Laurent
-import OAI.NumberTheory.Vojta.Geometry.Boundary.ChartBounds
-import OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Jacobian
-import OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorBound
-import OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCertificate
-import OAI.NumberTheory.Vojta.Geometry.LogDifferential.Isometry
-import OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.BoundedDegree
+module
+
+public import Laurent
+public import OAI.NumberTheory.Vojta.Geometry.Boundary.ChartBounds
+public import OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Jacobian
+public import OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorBound
+public import OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCertificate
+public import OAI.NumberTheory.Vojta.Geometry.LogDifferential.Isometry
+public import OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.BoundedDegree
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

@@ -1,4 +1,8 @@
-import GreedyBasis
+module
+
+public import GreedyBasis
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

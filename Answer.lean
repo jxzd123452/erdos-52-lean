@@ -1,4 +1,8 @@
-import PrimeCover
+module
+
+public import PrimeCover
+
+@[expose] public section
 
 /-!
 # Integer sum–product

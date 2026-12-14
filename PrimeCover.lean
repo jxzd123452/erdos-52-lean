@@ -1,4 +1,8 @@
-import CoverScale
+module
+
+public import CoverScale
+
+@[expose] public section
 
 open Finset Filter IntermediateField
 open scoped BigOperators Classical

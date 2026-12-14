@@ -1,8 +1,12 @@
-import V9
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Order.Filter.FilterProduct
-import Mathlib.RingTheory.AlgebraicIndependent.Defs
-import Mathlib.NumberTheory.Height.NumberField
+module
+
+public import V9
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Order.Filter.FilterProduct
+public import Mathlib.RingTheory.AlgebraicIndependent.Defs
+public import Mathlib.NumberTheory.Height.NumberField
+
+@[expose] public section
 
 /- Erdos52/TiltedTerms.lean -/
 section PortTiltedTerms

@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The Erdős–Szemerédi sum–product bound for finite sets of integers"
+  description: >-
+    For each real ε strictly between 0 and 1, a positive constant C depending
+    only on ε works for every finite set of N integers. Either its sumset or
+    its product set has at least C times N to the power 2 − ε distinct
+    elements. This is the integer formulation of Erdős problem 52. The proof
+    combines finite entropy and sampling estimates with arithmetic
+    logarithmic Jacobian bounds.
+  authors: ["jxzd123452"]
+  responsible_maintainers: ["jxzd123452"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B75", "11B30"]
+sources:
+  - title: "Erdős problem 52"
+    type: "problem statement"
+    location: "https://www.erdosproblems.com/52"
+    contributors:
+      - name: "Paul Erdős"
+        role: "problem proposer"
+      - name: "Endre Szemerédi"
+        role: "problem proposer"
+    relationship: "formalizes"
+    note: >-
+      Source of the integer conjecture. This project supplies a proof and
+      makes no claim of historical priority for the result.
+  - title: "On sums and products of integers"
+    authors: ["Paul Erdős", "Endre Szemerédi"]
+    type: "article"
+    location: "https://www.renyi.hu/~p_erdos/1983-18.pdf"
+    relationship: "background"
+    note: "Studies in Pure Mathematics, 1983, pages 213–218. Historical context for the conjecture."
+  - title: "Vojta's conjecture and strong Bombieri–Lang"
+    authors: ["OpenAI"]
+    type: "preprint"
+    location: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1"
+    relationship: "background"
+    note: >-
+      Arithmetic input. The proof uses the associated Lean logarithmic Jacobian
+      estimates through the imported OAI modules. No additional number-theoretic
+      axiom is postulated in the target.
+  - title: "Breaking the exponential barrier for unit equations and toric Mordell–Lang: iterated sumsets are near-maximal"
+    authors: ["D. Goel"]
+    type: "preprint"
+    id: "https://hexagonmath.org/2612.01634v1"
+    relationship: "adapts"
+    note: "Background and proof ideas concerning rare primes and the uniform hyperplane covering argument."
+  - title: "More on the sum-product problem for integers with few prime factors"
+    authors: ["R. Agrawal", "T. F. Bloom", "G. Petridis"]
+    type: "preprint"
+    id: "https://arxiv.org/abs/2512.04931v2"
+    relationship: "background"
+related_formalizations:
+  - id: "https://github.com/jxzd123452/erdos-52-lean/tree/67a22bf6cdb6f6bd178eb767e6d0948750d474d6"
+    relationship: "adapts"
+    note: "This branch ports the v11 proof to the Lean module system and the Palomar submission layout."
+  - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean"
+    relationship: "builds-on"
+    note: "Source of the OAI dependency tree, including the arithmetic Jacobian results. See OPENAI-SOURCES.txt and OPENAI-LICENSE.txt."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean"
+    relationship: "other"
+    note: "Related formulation of the target. The Challenge states the inequality with explicit Cartesian-product images."
+  - id: "Antigravity working draft for this project, prior to v11 (unpublished)"
+    relationship: "adapts"
+    note: "The original definitions, information theory and fourth-product arguments partly reuse the project's earlier Antigravity work."
+status:
+  scope: >-
+    The compared declaration covers all finite subsets of the integers,
+    including negative entries, zero and the empty set. The constant is
+    existential. The real-set variant is outside the proof. Counts below
+    exclude the deliberate placeholder in the isolated Challenge module.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex", "Antigravity (underlying model not recorded)"]
+      framework: "Codex and earlier Antigravity workspace"
+      tool_setup: >-
+        AI agents carried out extensive mathematical exploration, Lean proof
+        development, debugging and submission preparation using Lean, Lake,
+        Mathlib and local scripts under human direction.
+      cost:
+        wall_time: "Not tracked separately by method"
+        spend_usd: "Not tracked"
+        hardware: "Local Windows workstation for Lean builds"
+      prompting_notes: >-
+        The maintainer selected the integer problem, requested exploration of
+        arithmetic approaches and iterative formalization, and asked for
+        computational checks of the resulting theorem.
+  spend_usd: "Not tracked"
+  notes: "The agent contribution includes mathematical arguments and proof code. Human direction and release decisions were supplied by the maintainer."
+fidelity:
+  divergences: >-
+    The comparison uses real powers and the images of addition and
+    multiplication on ordered pairs, counting each value once. It bounds
+    the maximum and makes no claim that both sets are large. It includes
+    the empty set for 0 < ε < 1. No extension to arbitrary sets of reals
+    or claim of a line-by-line formalization of an informal manuscript is made.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    The v11 source includes a separate statement check and a Lean kernel
+    replay log. This submission ports that development to a new toolchain.
+    The Challenge imports Mathlib alone. No independent human review or
+    authorship endorsement by any cited source is claimed.
+alignment:
+  namespace: "Erdos52Registry"
+  statements:
+    - source: "Erdős problem 52, integer version"
+      lean: "Erdos52Registry.integer_sum_product"
+      module: "Solution"
+      status: "proved"
+      note: "IntegerSumProductCheck.to_direct converts Erdos52.erdos_52 to the explicit image formulation."
+acknowledgements: "Lean, Mathlib, the OpenAI math formalizations, the cited mathematical sources, the Palomar template, Codex and Antigravity."
