@@ -1,0 +1,13 @@
+# Preserve the originally verified bytes, including mixed newline conventions.
+*.lean -text
+*.json -text
+*.toml -text
+lean-toolchain -text
+*.log -text
+*.txt -text
+*.md text eol=lf
+*.sha256 text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+# Identify the unmodified upstream library separately from project sources.
+OAI/** linguist-vendored

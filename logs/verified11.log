@@ -1,0 +1,3 @@
+commit 0a7d702ba75db81ba09de7600adeefcd637588c1
+Read git trees for OAI and NumberTheory.
+Verified all 585 OAI source modules and LICENSE against pinned Git blob IDs.

@@ -1,0 +1,4 @@
+replaying Answer with --fresh
+Command: leanchecker --fresh --verbose Answer
+Exit code: 0
+Elapsed seconds: 716.4

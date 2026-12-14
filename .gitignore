@@ -1,0 +1,31 @@
+# Build products and local dependencies
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.ir
+*.c.o
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+# Local settings and working files
+.vscode/
+.idea/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.tmp
+*~
+# Release assets
+*.zip
+/combined/
+/Erdos52Complete.lean
+# Keep the checked verification records
+*.log
+!/logs/
+!/logs/*.log

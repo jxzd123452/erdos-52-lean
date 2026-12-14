@@ -1,0 +1,12 @@
+Erdos52.erdos_52 (ε : ℝ) :
+  0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℤ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
+Erdos52.sum_product_all_positive (ε : ℝ) :
+  0 < ε → ∃ c, 0 < c ∧ ∀ (A : Finset ℤ), A.Nonempty → c * ↑A.card ^ (2 - ε) ≤ max ↑(A + A).card ↑(A * A).card
+'Erdos52.sampling_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.laurent_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.Cover.bounded_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.common_prime_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.integer_sum_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.sum_product_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.erdos_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos52.sum_product_all_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3170 @@
+{
+  "Answer": [
+    "PrimeCover"
+  ],
+  "ArithmeticBound": [
+    "Laurent",
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.ChartBounds",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Jacobian",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorBound",
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCertificate",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Isometry",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.BoundedDegree"
+  ],
+  "ChartDet": [
+    "OperatorStage"
+  ],
+  "ChartPayment": [
+    "PrimePlace"
+  ],
+  "CoverScale": [
+    "LayerCost",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra"
+  ],
+  "FlagChart": [
+    "RowRecovery"
+  ],
+  "Fresh": [
+    "GenericField",
+    "Representatives",
+    "Mathlib.RingTheory.Algebraic.Cardinality"
+  ],
+  "FreshRows": [
+    "Fresh"
+  ],
+  "GenericField": [
+    "LogFrame",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations"
+  ],
+  "GenericPort": [
+    "V9",
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Order.Filter.FilterProduct",
+    "Mathlib.RingTheory.AlgebraicIndependent.Defs",
+    "Mathlib.NumberTheory.Height.NumberField"
+  ],
+  "GeometricUpper": [
+    "GenericField",
+    "RepChart"
+  ],
+  "GreedyBasis": [
+    "FreshRows",
+    "Mathlib.Data.Prod.Lex",
+    "Mathlib.RingTheory.Derivation.Lie"
+  ],
+  "JetSystem": [
+    "ShortJets"
+  ],
+  "Laurent": [
+    "GeometricUpper",
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.TruncatedCosts",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerBound"
+  ],
+  "LayerCost": [
+    "Scene"
+  ],
+  "LogFrame": [
+    "GenericPort",
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler",
+    "Mathlib.LinearAlgebra.Matrix.Adjugate"
+  ],
+  "MaskBudget": [
+    "SharedCharge"
+  ],
+  "OAI.LinearAlgebra.Determinant.Jacobi": [
+    "Mathlib.LinearAlgebra.Matrix.Adjugate",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.RingTheory.Derivation.Basic"
+  ],
+  "OAI.LinearAlgebra.GeneralLinear.Basic": [
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Permutation"
+  ],
+  "OAI.LinearAlgebra.GeneralLinear.Bruhat": [
+    "OAI.LinearAlgebra.GeneralLinear.Unitriangular"
+  ],
+  "OAI.LinearAlgebra.GeneralLinear.Unitriangular": [
+    "OAI.LinearAlgebra.GeneralLinear.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Block"
+  ],
+  "OAI.LinearAlgebra.Unitriangular.Basic": [
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.MeasureTheory.WeakLimit": [
+    "Mathlib.MeasureTheory.Measure.Support",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Topology.ContinuousMap.Algebra",
+    "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+    "Mathlib.Analysis.Convex.Cone.Extension",
+    "Mathlib.Topology.UrysohnsLemma"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Assemble": [
+    "OAI.NumberTheory.ABC.Assembly.Spec",
+    "OAI.NumberTheory.ABC.Assembly.Network",
+    "OAI.NumberTheory.ABC.Decoder.Spec",
+    "OAI.NumberTheory.ABC.Assembly.Split",
+    "OAI.NumberTheory.ABC.Assembly.Decode"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Decode": [
+    "OAI.NumberTheory.ABC.Assembly.Estimates",
+    "OAI.NumberTheory.ABC.Decoder.Spec"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Estimates": [
+    "OAI.NumberTheory.ABC.Assembly.Setup"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Network": [
+    "OAI.NumberTheory.ABC.Assembly.Estimates",
+    "OAI.NumberTheory.ABC.Transport.ExpansionSpec"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.NetworkProof": [
+    "OAI.NumberTheory.ABC.Assembly.Network",
+    "OAI.NumberTheory.ABC.Transport.Shuttle",
+    "OAI.NumberTheory.ABC.Decoder.Group"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Plan": [
+    "OAI.NumberTheory.ABC.Seed",
+    "OAI.NumberTheory.ABC.ScaleBounds",
+    "OAI.NumberTheory.ABC.Polar.Moments"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Reduction": [
+    "OAI.NumberTheory.ABC.Assembly.Spec",
+    "OAI.NumberTheory.ABC.Assembly.Assemble",
+    "OAI.NumberTheory.ABC.Assembly.NetworkProof",
+    "OAI.NumberTheory.ABC.Polar",
+    "OAI.NumberTheory.ABC.Decoder.Main",
+    "OAI.NumberTheory.ABC.Transport.BoxMain",
+    "OAI.NumberTheory.ABC.Transport.ExpansionMain"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Setup": [
+    "OAI.NumberTheory.ABC.Assembly.Plan",
+    "OAI.NumberTheory.ABC.ScalePower"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Spec": [
+    "OAI.NumberTheory.ABC.Obstruction",
+    "OAI.NumberTheory.ABC.Cost.Data"
+  ],
+  "OAI.NumberTheory.ABC.Assembly.Split": [
+    "OAI.NumberTheory.ABC.Assembly.Network",
+    "OAI.NumberTheory.ABC.Cost.TailSplit",
+    "OAI.NumberTheory.ABC.Transport.Good",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Factor"
+  ],
+  "OAI.NumberTheory.ABC.Basic": [
+    "Mathlib.Data.Nat.PrimeFin",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "OAI.NumberTheory.ABC.Certificate": [
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "Mathlib.Data.Matrix.Mul"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Bonus": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Copy": [
+    "OAI.NumberTheory.ABC.Cost.Geometry",
+    "OAI.NumberTheory.ABC.Cost.Bonus",
+    "OAI.NumberTheory.ABC.Cost.Switch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Data": [
+    "OAI.NumberTheory.ABC.Probes",
+    "OAI.NumberTheory.ABC.Decoder.Decode",
+    "OAI.NumberTheory.ABC.Transport.Core",
+    "OAI.NumberTheory.ABC.Cost.TailSplit"
+  ],
+  "OAI.NumberTheory.ABC.Cost.DataBasic": [
+    "OAI.NumberTheory.ABC.Cost.Data",
+    "OAI.NumberTheory.ABC.Cost.ProbeRank",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker",
+    "Mathlib.LinearAlgebra.Matrix.Rank"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FinalAssembly": [
+    "OAI.NumberTheory.ABC.Cost.StackBoundInterface",
+    "OAI.NumberTheory.ABC.Cost.MarkedSpec",
+    "OAI.NumberTheory.ABC.Cost.RestoreSpec",
+    "OAI.NumberTheory.ABC.Cost.FinalSelect",
+    "OAI.NumberTheory.ABC.Cost.FinalNumbers",
+    "OAI.NumberTheory.ABC.Cost.Copy",
+    "OAI.NumberTheory.ABC.Cost.LogCard",
+    "OAI.NumberTheory.ABC.ScaleBounds",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FinalNumbers": [
+    "OAI.NumberTheory.ABC.Cost.MarkedSpec",
+    "OAI.NumberTheory.ABC.Cost.Geometry",
+    "OAI.NumberTheory.ABC.Cost.MarkedTools",
+    "OAI.NumberTheory.ABC.ScaleLogs",
+    "OAI.NumberTheory.ABC.ScalePower"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FinalSelect": [
+    "OAI.NumberTheory.ABC.Cost.UpperDefs",
+    "OAI.NumberTheory.ABC.Cost.Data",
+    "OAI.NumberTheory.ABC.Cost.Tail",
+    "OAI.NumberTheory.ABC.Cost.DataBasic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FocusAct": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FocusDefs": [
+    "OAI.NumberTheory.ABC.Cost.MarkedTensor",
+    "OAI.NumberTheory.ABC.Cost.FocusAct"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FocusLower": [
+    "OAI.NumberTheory.ABC.Cost.FocusDefs",
+    "OAI.NumberTheory.ABC.Cost.Bonus",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FocusPlay": [
+    "OAI.NumberTheory.ABC.Cost.FocusDefs",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FocusResult": [
+    "OAI.NumberTheory.ABC.Cost.FocusSpec",
+    "OAI.NumberTheory.ABC.Cost.FocusPlay",
+    "OAI.NumberTheory.ABC.Cost.FocusLower",
+    "OAI.NumberTheory.ABC.Cost.UpperBasic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.FocusSpec": [
+    "OAI.NumberTheory.ABC.Cost.FocusDefs",
+    "OAI.NumberTheory.ABC.Cost.Bonus",
+    "OAI.NumberTheory.ABC.Cost.UpperDefs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Geometry": [
+    "OAI.NumberTheory.ABC.Cost.Scene",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry"
+  ],
+  "OAI.NumberTheory.ABC.Cost.LogCard": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Main": [
+    "OAI.NumberTheory.ABC.Cost.FinalAssembly",
+    "OAI.NumberTheory.ABC.HeightPrice.Close",
+    "OAI.NumberTheory.ABC.Cost.UpperRecovery",
+    "OAI.NumberTheory.ABC.Cost.StackBoundApply",
+    "OAI.NumberTheory.ABC.Cost.MarkedResult",
+    "OAI.NumberTheory.ABC.Cost.TailResult",
+    "OAI.NumberTheory.ABC.Cost.RestoreResult",
+    "OAI.NumberTheory.ABC.Cost.FocusResult"
+  ],
+  "OAI.NumberTheory.ABC.Cost.MarkedResult": [
+    "OAI.NumberTheory.ABC.Cost.MarkedSpec",
+    "OAI.NumberTheory.ABC.Cost.MarkedTools",
+    "OAI.NumberTheory.ABC.Cost.LogCard",
+    "OAI.NumberTheory.ABC.ScaleBounds",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws"
+  ],
+  "OAI.NumberTheory.ABC.Cost.MarkedSpec": [
+    "OAI.NumberTheory.ABC.Cost.Stack",
+    "OAI.NumberTheory.ABC.Cost.MarkedTensor",
+    "OAI.NumberTheory.ABC.HeightPrice.Spec"
+  ],
+  "OAI.NumberTheory.ABC.Cost.MarkedTensor": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Basic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.ABC.Cost.MarkedTools": [
+    "OAI.NumberTheory.ABC.Cost.MarkedTensor",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "OAI.NumberTheory.ABC.Cost.ProbeRank": [
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+  ],
+  "OAI.NumberTheory.ABC.Cost.RestoreDecoder": [
+    "OAI.NumberTheory.ABC.Cost.Tail",
+    "OAI.NumberTheory.ABC.Decoder.Decode"
+  ],
+  "OAI.NumberTheory.ABC.Cost.RestoreResult": [
+    "OAI.NumberTheory.ABC.Cost.RestoreSpec",
+    "OAI.NumberTheory.ABC.Cost.RestoreTest"
+  ],
+  "OAI.NumberTheory.ABC.Cost.RestoreRoute": [
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions"
+  ],
+  "OAI.NumberTheory.ABC.Cost.RestoreSpec": [
+    "OAI.NumberTheory.ABC.Cost.TailSpec",
+    "OAI.NumberTheory.ABC.Cost.FocusSpec"
+  ],
+  "OAI.NumberTheory.ABC.Cost.RestoreTest": [
+    "OAI.NumberTheory.ABC.Cost.RestoreDecoder",
+    "OAI.NumberTheory.ABC.Cost.RestoreRoute",
+    "OAI.NumberTheory.ABC.Cost.FocusAct"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Scene": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Defs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Stack": [
+    "OAI.NumberTheory.ABC.Cost.Data",
+    "OAI.NumberTheory.ABC.Cost.Scene",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.StackBoundApply": [
+    "OAI.NumberTheory.ABC.Cost.StackBoundInterface",
+    "OAI.NumberTheory.ABC.Cost.StackBoundProof",
+    "OAI.NumberTheory.ABC.Cost.DataBasic",
+    "OAI.NumberTheory.ABC.Transport.EvenFibers",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.StackBoundInterface": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ABC.Cost.Stack"
+  ],
+  "OAI.NumberTheory.ABC.Cost.StackBoundProof": [
+    "OAI.NumberTheory.ABC.Cost.StackBoundSpec",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Convex",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry"
+  ],
+  "OAI.NumberTheory.ABC.Cost.StackBoundSpec": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Switch": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry",
+    "Mathlib.Combinatorics.Additive.AP.Three.Behrend"
+  ],
+  "OAI.NumberTheory.ABC.Cost.Tail": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker"
+  ],
+  "OAI.NumberTheory.ABC.Cost.TailCuts": [
+    "OAI.NumberTheory.ABC.Cost.TailStackRank",
+    "OAI.NumberTheory.ABC.Transport.Core",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.TailRectangle": [
+    "OAI.NumberTheory.ABC.Cost.UpperDefs",
+    "OAI.NumberTheory.ABC.Cost.Scene",
+    "OAI.NumberTheory.ABC.Cost.TailCuts",
+    "OAI.NumberTheory.ABC.Cost.UpperMatrix",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry"
+  ],
+  "OAI.NumberTheory.ABC.Cost.TailResult": [
+    "OAI.NumberTheory.ABC.Cost.TailSpec",
+    "OAI.NumberTheory.ABC.Cost.TailRectangle",
+    "OAI.NumberTheory.ABC.Cost.UpperBasic",
+    "OAI.NumberTheory.ABC.ScaleLogs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.TailSpec": [
+    "OAI.NumberTheory.ABC.Cost.Tail",
+    "OAI.NumberTheory.ABC.Cost.Stack",
+    "OAI.NumberTheory.ABC.Cost.UpperDefs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.TailSplit": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Defs"
+  ],
+  "OAI.NumberTheory.ABC.Cost.TailStackRank": [
+    "OAI.NumberTheory.ABC.Cost.Tail",
+    "OAI.NumberTheory.ABC.Cost.TailSplit",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Tensor"
+  ],
+  "OAI.NumberTheory.ABC.Cost.UpperBasic": [
+    "OAI.NumberTheory.ABC.Cost.UpperDefs",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Cost.UpperCold": [
+    "OAI.NumberTheory.ABC.Cost.UpperBasic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry"
+  ],
+  "OAI.NumberTheory.ABC.Cost.UpperDefs": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula"
+  ],
+  "OAI.NumberTheory.ABC.Cost.UpperLift": [
+    "OAI.NumberTheory.ABC.Cost.UpperDefs",
+    "OAI.NumberTheory.ABC.Cost.UpperCold",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Convex",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Value"
+  ],
+  "OAI.NumberTheory.ABC.Cost.UpperMatrix": [
+    "OAI.NumberTheory.ABC.Cost.UpperCold",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Factor"
+  ],
+  "OAI.NumberTheory.ABC.Cost.UpperRecovery": [
+    "OAI.NumberTheory.ABC.Cost.UpperDefs",
+    "OAI.NumberTheory.ABC.Cost.UpperLift",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sampling",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Block": [
+    "Mathlib.Algebra.MvPolynomial.Rename",
+    "Mathlib.Data.Finsupp.Weight"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Count": [
+    "OAI.NumberTheory.ABC.Decoder.Slot",
+    "OAI.NumberTheory.ABC.Decoder.Ratio",
+    "Mathlib.Analysis.Complex.Exponential"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Decode": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Defs"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Group": [
+    "OAI.NumberTheory.ABC.Decoder.Root"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.GroupDefs": [
+    "OAI.LinearAlgebra.Unitriangular.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Transvection"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Inflate": [
+    "OAI.NumberTheory.ABC.Decoder.Block",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.JetDecode": [
+    "OAI.NumberTheory.ABC.Decoder.Inflate",
+    "OAI.NumberTheory.ABC.Decoder.PacketFrame",
+    "OAI.NumberTheory.ABC.Witt.WeightsBasic"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Main": [
+    "OAI.NumberTheory.ABC.Decoder.Spec",
+    "OAI.NumberTheory.ABC.Decoder.OrbitProof",
+    "OAI.NumberTheory.ABC.Decoder.PacketRealize",
+    "OAI.NumberTheory.ABC.Decoder.Robust"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Orbit": [
+    "OAI.NumberTheory.ABC.Decoder.SlotDefs",
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "Mathlib.Algebra.Field.ZMod"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.OrbitNormal": [
+    "OAI.NumberTheory.ABC.Decoder.Group",
+    "OAI.NumberTheory.ABC.Decoder.SlotDefs",
+    "OAI.NumberTheory.ABC.Witt.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.OrbitProof": [
+    "OAI.NumberTheory.ABC.Decoder.Orbit",
+    "OAI.NumberTheory.ABC.Decoder.OrbitWeights",
+    "OAI.NumberTheory.ABC.Decoder.Parameter",
+    "Mathlib.RingTheory.MvPolynomial.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.OrbitWeights": [
+    "OAI.NumberTheory.ABC.Decoder.OrbitNormal",
+    "OAI.NumberTheory.ABC.Witt.Ops"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Packet": [
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Data.Matrix.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketCartier": [
+    "Mathlib.Algebra.Polynomial.Expand",
+    "Mathlib.Algebra.Polynomial.Taylor"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketConstruct": [
+    "OAI.NumberTheory.ABC.Decoder.PacketFrame",
+    "OAI.NumberTheory.Transcendence.Shared.Matrix.BlockUnitriangular"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketFrame": [
+    "OAI.NumberTheory.ABC.Decoder.Orbit",
+    "OAI.NumberTheory.ABC.Decoder.Slot",
+    "OAI.NumberTheory.ABC.Decoder.PacketStrong"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketLine": [
+    "OAI.NumberTheory.ABC.Decoder.PacketConstruct",
+    "OAI.NumberTheory.ABC.Decoder.PacketCartier",
+    "OAI.NumberTheory.ABC.Decoder.Parameter"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketOption": [
+    "Mathlib.Algebra.MvPolynomial.Equiv",
+    "Mathlib.Algebra.Polynomial.Taylor"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketRealize": [
+    "OAI.NumberTheory.ABC.Decoder.PacketFrame",
+    "OAI.NumberTheory.ABC.Decoder.Count",
+    "OAI.NumberTheory.ABC.Decoder.PacketLine"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.PacketStrong": [
+    "OAI.NumberTheory.ABC.Decoder.Packet",
+    "OAI.NumberTheory.ABC.Decoder.GroupDefs",
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.LinearAlgebra.Dimension.Finrank",
+    "Mathlib.Basic.Real.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Parameter": [
+    "OAI.NumberTheory.ABC.Decoder.PacketOption",
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Ratio": [
+    "OAI.NumberTheory.ABC.Witt.Weight",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Logic.Equiv.Fin.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Robust": [
+    "OAI.NumberTheory.ABC.Decoder.Spec",
+    "OAI.NumberTheory.ABC.Decoder.Transfer"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Root": [
+    "OAI.NumberTheory.ABC.Decoder.GroupDefs"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Slot": [
+    "OAI.NumberTheory.ABC.Decoder.SlotDefs",
+    "OAI.NumberTheory.ABC.Decoder.Root",
+    "OAI.NumberTheory.ABC.Witt.WeightsSupport"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.SlotDefs": [
+    "OAI.NumberTheory.ABC.Decoder.GroupDefs",
+    "OAI.NumberTheory.ABC.Witt.Weight"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Spec": [
+    "OAI.NumberTheory.ABC.Decoder.Decode",
+    "OAI.NumberTheory.ABC.Decoder.PacketStrong",
+    "OAI.NumberTheory.ABC.Certificate",
+    "OAI.NumberTheory.ABC.Polar.Statement"
+  ],
+  "OAI.NumberTheory.ABC.Decoder.Transfer": [
+    "OAI.NumberTheory.ABC.Decoder.JetDecode",
+    "OAI.NumberTheory.ABC.Polar.Statement",
+    "OAI.NumberTheory.ABC.Witt.Eval",
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst"
+  ],
+  "OAI.NumberTheory.ABC.FiniteObstruction": [
+    "OAI.NumberTheory.ABC.Obstruction",
+    "OAI.NumberTheory.ABC.Assembly.Reduction",
+    "OAI.NumberTheory.ABC.Cost.Main"
+  ],
+  "OAI.NumberTheory.ABC.HeightBounds": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Budget",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Close": [
+    "OAI.NumberTheory.ABC.HeightPrice.Spec",
+    "OAI.NumberTheory.ABC.HeightPrice.Menu",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.HeightProfile",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Obstruction",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.TensorHeight",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Close",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Descent",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Restrict",
+    "Mathlib.Analysis.Complex.IsIntegral"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Glue": [
+    "OAI.NumberTheory.ABC.HeightPrice.Patched",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Approx"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Height": [
+    "OAI.NumberTheory.ABC.HeightPrice.Offers",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.ABC.HeightPrice.Glue",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Value"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Menu": [
+    "OAI.NumberTheory.ABC.HeightPrice.Spec",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly",
+    "OAI.NumberTheory.ABC.HeightPrice.Height",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Value"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Offers": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Amp",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NF",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Patched": [
+    "OAI.NumberTheory.ABC.HeightPrice.Offers",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Arithmetic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum"
+  ],
+  "OAI.NumberTheory.ABC.HeightPrice.Spec": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NF"
+  ],
+  "OAI.NumberTheory.ABC.Homogeneous": [
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Algebra.MvPolynomial.CommRing"
+  ],
+  "OAI.NumberTheory.ABC.Obstruction": [
+    "OAI.NumberTheory.ABC.Seed",
+    "OAI.NumberTheory.ABC.Probes",
+    "OAI.NumberTheory.ABC.Certificate"
+  ],
+  "OAI.NumberTheory.ABC.Polar": [
+    "OAI.NumberTheory.ABC.Polar.Statement",
+    "OAI.NumberTheory.ABC.Polar.Signs",
+    "OAI.NumberTheory.ABC.Polar.DualTransfer",
+    "OAI.NumberTheory.ABC.Polar.RetractionTriangular",
+    "OAI.NumberTheory.ABC.Polar.Linear"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualAction": [
+    "OAI.NumberTheory.ABC.Polar.DualPairing",
+    "OAI.NumberTheory.ABC.Witt.WeightsBasic",
+    "OAI.NumberTheory.ABC.Homogeneous"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualPairing": [
+    "Mathlib.LinearAlgebra.PerfectPairing.Basic",
+    "Mathlib.RingTheory.MvPolynomial.Basic",
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualPrimitives": [
+    "Mathlib.Algebra.MvPolynomial.Funext",
+    "Mathlib.Algebra.CharP.Defs",
+    "OAI.RingTheory.AdditivePolynomial"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualPull": [
+    "OAI.NumberTheory.ABC.Witt.Translate",
+    "OAI.NumberTheory.ABC.Witt.Bounds"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualPush": [
+    "OAI.NumberTheory.ABC.Polar.DualPull",
+    "OAI.NumberTheory.ABC.Polar.DualWittAction"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualTransfer": [
+    "OAI.NumberTheory.ABC.Polar.DualPush",
+    "OAI.NumberTheory.ABC.Polar.RetractionAPI"
+  ],
+  "OAI.NumberTheory.ABC.Polar.DualWittAction": [
+    "OAI.NumberTheory.ABC.Polar.DualAction",
+    "OAI.NumberTheory.ABC.Witt.TranslateBounds",
+    "OAI.NumberTheory.ABC.Polar.DualPrimitives",
+    "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure"
+  ],
+  "OAI.NumberTheory.ABC.Polar.Linear": [
+    "OAI.NumberTheory.ABC.Polar.LinearStatement",
+    "OAI.NumberTheory.ABC.Polar.Repeat",
+    "OAI.NumberTheory.ABC.Polar.LinearReduction",
+    "OAI.NumberTheory.ABC.Polar.LinearSquare",
+    "OAI.NumberTheory.ABC.Polar.LinearFold",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearCube": [
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Algebra.BigOperators.Pi",
+    "Mathlib.Algebra.BigOperators.GroupWithZero.Action",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearFold": [
+    "OAI.NumberTheory.ABC.Polar.Retraction",
+    "Mathlib.Data.Fintype.Prod",
+    "OAI.NumberTheory.ABC.Homogeneous",
+    "Mathlib.RingTheory.Ideal.Basic",
+    "Mathlib.Data.Fintype.BigOperators"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearLaplacian": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "OAI.NumberTheory.ABC.Polar.LinearCube",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearPotential": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "OAI.NumberTheory.ABC.Polar.LinearCube",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+    "OAI.NumberTheory.ABC.Polar.LinearLaplacian",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.Algebra.Module.LinearMap.Rat",
+    "Mathlib.Data.Fintype.Powerset"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearRecurrence": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "OAI.NumberTheory.ABC.Polar.LinearCube",
+    "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+    "OAI.NumberTheory.ABC.Polar.LinearPotential"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearReduction": [
+    "OAI.NumberTheory.ABC.Polar.LinearRecurrence",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Order.Filter.AtTopBot.Basic",
+    "Mathlib.RingTheory.MvPolynomial.Localization",
+    "Mathlib.RingTheory.Localization.Rat",
+    "Mathlib.RingTheory.Localization.Integer",
+    "Mathlib.Data.Fintype.Powerset"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearSquare": [
+    "OAI.NumberTheory.ABC.Polar.Retraction",
+    "OAI.NumberTheory.ABC.Polar.LinearRecurrence",
+    "OAI.NumberTheory.ABC.Homogeneous"
+  ],
+  "OAI.NumberTheory.ABC.Polar.LinearStatement": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "OAI.NumberTheory.ABC.Polar.Retraction",
+    "Mathlib.Order.Filter.AtTopBot.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Polar.Moments": [
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Polar.Repeat": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Tactic.Ring"
+  ],
+  "OAI.NumberTheory.ABC.Polar.Retraction": [
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+    "Mathlib.Data.ZMod.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Polar.RetractionAPI": [
+    "OAI.NumberTheory.ABC.Polar.Retraction",
+    "OAI.NumberTheory.ABC.Homogeneous"
+  ],
+  "OAI.NumberTheory.ABC.Polar.RetractionDigit": [
+    "OAI.NumberTheory.ABC.Homogeneous",
+    "Mathlib.Algebra.MvPolynomial.Expand"
+  ],
+  "OAI.NumberTheory.ABC.Polar.RetractionDilate": [
+    "OAI.NumberTheory.ABC.Polar.Retraction",
+    "OAI.NumberTheory.ABC.Polar.RetractionDigit",
+    "Mathlib.RingTheory.MvPolynomial.Expand"
+  ],
+  "OAI.NumberTheory.ABC.Polar.RetractionExtend": [
+    "OAI.NumberTheory.ABC.Homogeneous",
+    "Mathlib.Algebra.MvPolynomial.Supported",
+    "Mathlib.RingTheory.TensorProduct.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Polar.RetractionSlot": [
+    "OAI.NumberTheory.ABC.Polar.RetractionExtend",
+    "OAI.NumberTheory.ABC.Polar.RetractionDilate"
+  ],
+  "OAI.NumberTheory.ABC.Polar.RetractionTriangular": [
+    "OAI.NumberTheory.ABC.Polar.Retraction",
+    "OAI.NumberTheory.ABC.Polar.RetractionSlot"
+  ],
+  "OAI.NumberTheory.ABC.Polar.Signs": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "OAI.NumberTheory.ABC.Polar.Repeat",
+    "Mathlib.FieldTheory.Finite.GaloisField",
+    "Mathlib.NumberTheory.LegendreSymbol.AddCharacter",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "OAI.NumberTheory.ABC.Polar.Statement": [
+    "OAI.NumberTheory.ABC.Polar.Moments",
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "Mathlib.Order.Filter.AtTopBot.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Probes": [
+    "OAI.NumberTheory.ABC.Scale",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NF"
+  ],
+  "OAI.NumberTheory.ABC.Rational.Base": [
+    "OAI.NumberTheory.ABC.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Rational.BaseBounds": [
+    "OAI.NumberTheory.ABC.Rational.Base"
+  ],
+  "OAI.NumberTheory.ABC.Rational.Evaluation": [
+    "OAI.NumberTheory.Transcendence.PolyAction.Coords",
+    "OAI.NumberTheory.Transcendence.PolyAction.Span",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+  ],
+  "OAI.NumberTheory.ABC.Rational.Form": [
+    "OAI.NumberTheory.Transcendence.PolyAction.Defs",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Data.Fintype.Sigma"
+  ],
+  "OAI.NumberTheory.ABC.Rational.Probe": [
+    "OAI.NumberTheory.ABC.Rational.Base",
+    "OAI.NumberTheory.ABC.Rational.Form",
+    "OAI.NumberTheory.ABC.Rational.Saving",
+    "Mathlib.Data.Fintype.Option"
+  ],
+  "OAI.NumberTheory.ABC.Rational.ProbesBounds": [
+    "OAI.NumberTheory.ABC.Rational.Form",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Rational.ProbesCodes": [
+    "OAI.NumberTheory.ABC.Rational.Probe",
+    "OAI.NumberTheory.ABC.Rational.ProbesDigits",
+    "OAI.NumberTheory.ABC.Rational.BaseBounds",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "OAI.NumberTheory.ABC.Rational.ProbesDigits": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm"
+  ],
+  "OAI.NumberTheory.ABC.Rational.ProbesDimensions": [
+    "OAI.NumberTheory.ABC.Rational.ProbesCodes",
+    "OAI.NumberTheory.ABC.Rational.ProbesBounds",
+    "OAI.NumberTheory.Transcendence.PolyAction.Coords"
+  ],
+  "OAI.NumberTheory.ABC.Rational.Saving": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Data.Matrix.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Rational.SignedDigits": [
+    "OAI.NumberTheory.ABC.Rational.ProbesDigits"
+  ],
+  "OAI.NumberTheory.ABC.Residual.HassePower": [
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse"
+  ],
+  "OAI.NumberTheory.ABC.Scale": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.ScaleBounds": [
+    "OAI.NumberTheory.ABC.Scale"
+  ],
+  "OAI.NumberTheory.ABC.ScaleLogs": [
+    "OAI.NumberTheory.ABC.ScaleBounds",
+    "Mathlib.Algebra.Order.Floor.Semifield"
+  ],
+  "OAI.NumberTheory.ABC.ScalePower": [
+    "OAI.NumberTheory.ABC.ScaleBounds"
+  ],
+  "OAI.NumberTheory.ABC.Seed": [
+    "OAI.NumberTheory.ABC.Scale"
+  ],
+  "OAI.NumberTheory.ABC.Split.Core": [
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse"
+  ],
+  "OAI.NumberTheory.ABC.Split.Displacement": [
+    "OAI.NumberTheory.ABC.Split.Rect",
+    "OAI.NumberTheory.ABC.Split.Taylor"
+  ],
+  "OAI.NumberTheory.ABC.Split.DisplacementEncoding": [
+    "OAI.NumberTheory.ABC.Split.Displacement",
+    "OAI.NumberTheory.ABC.Residual.HassePower",
+    "Mathlib.RingTheory.Congruence.Defs",
+    "OAI.NumberTheory.ABC.Split.Factor"
+  ],
+  "OAI.NumberTheory.ABC.Split.Factor": [
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Finsupp.Weight"
+  ],
+  "OAI.NumberTheory.ABC.Split.Pairing": [
+    "OAI.NumberTheory.ABC.Split.Rect",
+    "OAI.NumberTheory.ABC.Certificate",
+    "OAI.NumberTheory.Transcendence.PolyAction.Defs",
+    "OAI.NumberTheory.Transcendence.PolyAction.Coords"
+  ],
+  "OAI.NumberTheory.ABC.Split.Rect": [
+    "OAI.NumberTheory.ABC.Split.Core",
+    "OAI.NumberTheory.ABC.Witt.JetBasic"
+  ],
+  "OAI.NumberTheory.ABC.Split.Taylor": [
+    "OAI.NumberTheory.ABC.Split.Core",
+    "Mathlib.Algebra.MvPolynomial.NoZeroDivisors"
+  ],
+  "OAI.NumberTheory.ABC.Transport.BoxArithmetic": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Tactic.GCongr"
+  ],
+  "OAI.NumberTheory.ABC.Transport.BoxBoundary": [
+    "OAI.NumberTheory.ABC.Transport.BoxSpec",
+    "OAI.NumberTheory.ABC.Transport.BoxDilation",
+    "OAI.NumberTheory.ABC.Transport.Match",
+    "OAI.NumberTheory.ABC.Decoder.Group",
+    "OAI.NumberTheory.Transcendence.AGL.Tile"
+  ],
+  "OAI.NumberTheory.ABC.Transport.BoxDilation": [
+    "OAI.NumberTheory.ABC.Decoder.GroupDefs",
+    "OAI.NumberTheory.ABC.Transport.BoxArithmetic",
+    "Mathlib.Algebra.Group.Pointwise.Set.Basic",
+    "Mathlib.Algebra.Group.Pointwise.Set.ListOfFn",
+    "OAI.NumberTheory.Transcendence.Shared.Matrix.UnitriangularGrowth"
+  ],
+  "OAI.NumberTheory.ABC.Transport.BoxMain": [
+    "OAI.NumberTheory.ABC.Transport.BoxSpec",
+    "OAI.NumberTheory.ABC.Transport.Match",
+    "OAI.NumberTheory.ABC.Transport.BoxBoundary",
+    "OAI.NumberTheory.ABC.Transport.BoxWord"
+  ],
+  "OAI.NumberTheory.ABC.Transport.BoxSpec": [
+    "OAI.NumberTheory.ABC.Decoder.GroupDefs",
+    "OAI.NumberTheory.ABC.Transport.Core",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Transport.BoxWord": [
+    "OAI.NumberTheory.ABC.Decoder.Group",
+    "Mathlib.Algebra.Group.Pointwise.Set.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Core": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Defs",
+    "Mathlib.Algebra.Field.ZMod"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Defs": [
+    "OAI.NumberTheory.ABC.Transport.Core",
+    "OAI.NumberTheory.ABC.Decoder.Packet"
+  ],
+  "OAI.NumberTheory.ABC.Transport.EvenFibers": [
+    "OAI.NumberTheory.ABC.Transport.Core"
+  ],
+  "OAI.NumberTheory.ABC.Transport.ExpansionMain": [
+    "OAI.NumberTheory.ABC.Transport.ExpansionSpec",
+    "OAI.NumberTheory.ABC.Transport.ExpansionPath",
+    "OAI.NumberTheory.ABC.Transport.BoxMain",
+    "OAI.NumberTheory.ABC.Transport.HermiteMain"
+  ],
+  "OAI.NumberTheory.ABC.Transport.ExpansionPath": [
+    "OAI.NumberTheory.ABC.Transport.ExpansionSpec",
+    "OAI.NumberTheory.ABC.Transport.HermiteSpec",
+    "OAI.NumberTheory.ABC.Transport.ExpansionSchedule",
+    "OAI.NumberTheory.ABC.Transport.Shuttle",
+    "OAI.NumberTheory.ABC.Decoder.Group",
+    "OAI.NumberTheory.ABC.Transport.ExpansionScheduleProof"
+  ],
+  "OAI.NumberTheory.ABC.Transport.ExpansionSchedule": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Transport.ExpansionScheduleProof": [
+    "OAI.NumberTheory.ABC.Transport.ExpansionSchedule",
+    "Mathlib.Tactic.GCongr"
+  ],
+  "OAI.NumberTheory.ABC.Transport.ExpansionSpec": [
+    "OAI.NumberTheory.ABC.Transport.BoxSpec",
+    "OAI.NumberTheory.ABC.Transport.Defs",
+    "OAI.NumberTheory.ABC.Decoder.PacketStrong"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Good": [
+    "OAI.NumberTheory.ABC.Transport.Defs",
+    "OAI.NumberTheory.ABC.Transport.Matrix",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Factor"
+  ],
+  "OAI.NumberTheory.ABC.Transport.HermiteHeight": [
+    "OAI.NumberTheory.ABC.Transport.HermiteMatrix",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Transport.HermiteLeakage": [
+    "OAI.NumberTheory.ABC.Transport.Core",
+    "OAI.NumberTheory.ABC.Transport.HermiteMatrix"
+  ],
+  "OAI.NumberTheory.ABC.Transport.HermiteMain": [
+    "OAI.NumberTheory.ABC.Transport.HermiteSpec",
+    "OAI.NumberTheory.ABC.Transport.HermiteMatrix",
+    "OAI.NumberTheory.ABC.Transport.HermiteHeight",
+    "OAI.NumberTheory.ABC.Transport.HermiteLeakage",
+    "OAI.NumberTheory.ABC.Decoder.Group"
+  ],
+  "OAI.NumberTheory.ABC.Transport.HermiteMatrix": [
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.RingTheory.Polynomial.Basic",
+    "OAI.NumberTheory.Transcendence.Hermite"
+  ],
+  "OAI.NumberTheory.ABC.Transport.HermiteSpec": [
+    "OAI.NumberTheory.ABC.Transport.Defs",
+    "OAI.NumberTheory.ABC.Decoder.PacketStrong",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Match": [
+    "OAI.NumberTheory.ABC.Transport.Core",
+    "Mathlib.Logic.Equiv.Fintype"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Matrix": [
+    "OAI.NumberTheory.ABC.Transport.Core"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Ride": [
+    "OAI.NumberTheory.ABC.Transport.Good",
+    "OAI.NumberTheory.ABC.Transport.Match"
+  ],
+  "OAI.NumberTheory.ABC.Transport.Shuttle": [
+    "OAI.NumberTheory.ABC.Transport.Ride",
+    "OAI.NumberTheory.ABC.Transport.EvenFibers"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Basic": [
+    "OAI.NumberTheory.ABC.Witt.Vec",
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.RingTheory.WittVector.Identities",
+    "Mathlib.RingTheory.Nilpotent.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Bounds": [
+    "OAI.NumberTheory.ABC.Witt.Energy"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Defs": [
+    "OAI.NumberTheory.ABC.Witt.Vec",
+    "OAI.NumberTheory.ABC.Witt.Weight"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Determinant": [
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.RingTheory.MvPolynomial.Expand"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Energy": [
+    "OAI.NumberTheory.ABC.Witt.Ops"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Eval": [
+    "OAI.NumberTheory.ABC.Witt.Defs"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Expand": [
+    "OAI.NumberTheory.ABC.Witt.Bounds"
+  ],
+  "OAI.NumberTheory.ABC.Witt.JetBasic": [
+    "OAI.NumberTheory.ABC.Witt.Eval",
+    "OAI.NumberTheory.ABC.Witt.WeightsBasic"
+  ],
+  "OAI.NumberTheory.ABC.Witt.JetInverse": [
+    "OAI.NumberTheory.ABC.Witt.JetBasic",
+    "OAI.NumberTheory.ABC.Witt.Bounds"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Ops": [
+    "OAI.NumberTheory.ABC.Witt.Basic",
+    "OAI.NumberTheory.ABC.Witt.Eval",
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Translate": [
+    "OAI.NumberTheory.ABC.Witt.Eval",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Sum"
+  ],
+  "OAI.NumberTheory.ABC.Witt.TranslateBounds": [
+    "OAI.NumberTheory.ABC.Witt.Translate",
+    "OAI.NumberTheory.ABC.Witt.Bounds",
+    "OAI.NumberTheory.ABC.Witt.WeightsCoeffL"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Vec": [
+    "Mathlib.RingTheory.WittVector.Truncated",
+    "Mathlib.RingTheory.WittVector.Teichmuller",
+    "Mathlib.Algebra.Ring.TransferInstance"
+  ],
+  "OAI.NumberTheory.ABC.Witt.Weight": [
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Algebra.MvPolynomial.Equiv",
+    "Mathlib.RingTheory.MvPolynomial.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Witt.WeightsBasic": [
+    "OAI.NumberTheory.ABC.Witt.WeightsSupport"
+  ],
+  "OAI.NumberTheory.ABC.Witt.WeightsCoeffL": [
+    "OAI.NumberTheory.ABC.Witt.WeightsBasic",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Sum"
+  ],
+  "OAI.NumberTheory.ABC.Witt.WeightsSubst": [
+    "OAI.NumberTheory.ABC.Witt.WeightsBasic"
+  ],
+  "OAI.NumberTheory.ABC.Witt.WeightsSupport": [
+    "OAI.NumberTheory.ABC.Witt.Weight",
+    "Mathlib.Algebra.MvPolynomial.CommRing"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Difference": [
+    "Mathlib.Algebra.Group.ForwardDiff",
+    "Mathlib.Algebra.CharP.Defs",
+    "Mathlib.Data.Nat.Choose.Dvd"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Eliminate": [
+    "OAI.NumberTheory.ABC.Zero.Statement",
+    "OAI.NumberTheory.ABC.Zero.Tangent",
+    "OAI.NumberTheory.ABC.Witt.TranslateBounds",
+    "OAI.NumberTheory.ABC.Witt.Determinant",
+    "OAI.NumberTheory.ABC.Zero.Wronskian"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Main": [
+    "OAI.NumberTheory.ABC.Zero.Eliminate",
+    "OAI.NumberTheory.ABC.Witt.Determinant",
+    "Mathlib.Algebra.Polynomial.Roots"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Root": [
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.LinearAlgebra.Matrix.Adjugate",
+    "Mathlib.RingTheory.MvPolynomial.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Statement": [
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.Order.Filter.AtTopBot.Basic"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Tangent": [
+    "OAI.NumberTheory.ABC.Witt.Translate",
+    "OAI.NumberTheory.ABC.Zero.Root",
+    "OAI.NumberTheory.ABC.Witt.Basic",
+    "OAI.NumberTheory.ABC.Zero.Difference"
+  ],
+  "OAI.NumberTheory.ABC.Zero.Wronskian": [
+    "Mathlib.RingTheory.Derivation.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+    "OAI.LinearAlgebra.Determinant.Jacobi"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.BlockRestrictions": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IRes",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Defs"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Descent": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sampling",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Limit",
+    "OAI.NumberTheory.Transcendence.Arith.Place.RelativeLemmas",
+    "Mathlib.Analysis.Complex.IsIntegral"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Direct": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.BlockRestrictions",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.API",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Profile"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Admissible": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Direct",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.FlexTopology",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Cost",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Minorant",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Close": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Relay"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Cost": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Extract": [
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Eigenvector"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Hull": [
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Group.Pointwise.Bounds",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Minorant": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Hull",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Extract",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Relay": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Wire",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Upgrade"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Score": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Admissible",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Wire": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Score",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Convex",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry",
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.CompactSelection"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.FlexTopology": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Limit"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Amp": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Arithmetic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Arithmetic": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Minkowski",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Approx",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Budget"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Obstruction": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Amp",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Arithmetic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Value"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.HeightProfile": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Obstruction",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Upgrade",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Restrict",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IRes": [
+    "Mathlib.Algebra.Ring.Subring.Basic",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IResAPI": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IRes",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Convex": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Split",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Movement",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Coupling": [
+    "Mathlib.Analysis.SpecificLimits.Basic"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Cut": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Exterior"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Exterior": [
+    "Mathlib.Data.Matrix.Basic",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Split": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Coupling",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Movement",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Cut"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Limit": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Movement": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Restrict": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sampling": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "Mathlib.Topology.Order.WithTop"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.TensorHeight": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Obstruction",
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Transference",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Square",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Existence",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Amplification",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskPanel",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskRouting",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostSimulate",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchFinish",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseA",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBOutput",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorConstruction",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorMeso",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorNumeric",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Final",
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Crossing",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Kirsz"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.API": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Restrictions",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Cost",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Basic": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Defs"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Cost": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Expansion"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Defs": [
+    "Mathlib.Data.Set.Finite.Lattice",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Basic"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Expansion": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IRes",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Defs"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Pure": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Expansion"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Push": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Basic",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Expansion",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Restrictions": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Push",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Pure",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IResAPI"
+  ],
+  "OAI.NumberTheory.Transcendence.AGL.Basic": [
+    "OAI.NumberTheory.Transcendence.Drive.AGL"
+  ],
+  "OAI.NumberTheory.Transcendence.AGL.Tile": [
+    "OAI.NumberTheory.Transcendence.AGL.Basic",
+    "OAI.NumberTheory.Transcendence.Shared.Matrix.BlockUnitriangular",
+    "Mathlib.Data.ZMod.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Adelic.Basic": [
+    "Mathlib.Algebra.Algebra.Hom.Rat",
+    "OAI.NumberTheory.Transcendence.Arith.Adelic.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Adelic.Defs": [
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+    "Mathlib.NumberTheory.Padics.Complex",
+    "Mathlib.Algebra.BigOperators.Expect",
+    "Mathlib.Algebra.Order.BigOperators.Expect",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic": [
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Logs",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Budget"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs": [
+    "Mathlib.NumberTheory.Height.NumberField"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Degree": [
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int": [
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Logs": [
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Degree",
+    "OAI.NumberTheory.Transcendence.Arith.Adelic.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations": [
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Roots": [
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations",
+    "Mathlib.Analysis.Polynomial.CauchyBound"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Basic": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Defs",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Defs": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.LinearAlgebra.Determinant",
+    "Mathlib.LinearAlgebra.TensorProduct.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Det": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Basic",
+    "Mathlib.LinearAlgebra.Matrix.AbsoluteValue"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Exact": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Det",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Operations",
+    "Mathlib.Algebra.Exact.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Minkowski": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Count",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Exact",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Approx",
+    "Mathlib.NumberTheory.NumberField.Discriminant.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.NF": [
+    "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Minima"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NF",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Det",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Operations": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Basic",
+    "Mathlib.LinearAlgebra.TensorProduct.Basis"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Gauge.Pivot": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Det",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Operations"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.Count": [
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Lattice",
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Mahler",
+    "Mathlib.Analysis.Matrix.Normed",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Det",
+    "Mathlib.LinearAlgebra.FreeModule.ModN"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.Lattice": [
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.MinimaBasic",
+    "Mathlib.Algebra.Module.ZLattice.Covolume"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.Mahler": [
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+    "Mathlib.Topology.Instances.Matrix",
+    "Mathlib.Analysis.Normed.Group.Constructions",
+    "Mathlib.Analysis.Normed.Group.Real"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.Minima": [
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.MinimaBasic": [
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Minima",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.Transfer": [
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.NumberTheory.Zsqrtd.GaussianInt"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Geometry.Transference": [
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Transfer",
+    "Mathlib.Analysis.RCLike.Extend",
+    "Mathlib.MeasureTheory.Group.GeometryOfNumbers",
+    "Mathlib.Algebra.Module.ZLattice.Basic",
+    "Mathlib.Analysis.InnerProductSpace.Dual"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Approx": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Padic",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Infinity",
+    "Mathlib.RingTheory.FractionalIdeal.Norm",
+    "Mathlib.RingTheory.DedekindDomain.Factorization"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Budget": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product",
+    "Mathlib.NumberTheory.Height.NumberField"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Defs": [
+    "Mathlib.Topology.Algebra.Group.Units",
+    "Mathlib.NumberTheory.NumberField.Completion.FinitePlace",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification",
+    "Mathlib.Analysis.Normed.Field.WithAbs",
+    "Mathlib.Analysis.Normed.Field.Instances",
+    "Mathlib.Analysis.Normed.Module.Completion",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.RingTheory.Ideal.Int",
+    "Mathlib.RingTheory.RamificationInertia.Inertia",
+    "Mathlib.RingTheory.RamificationInertia.Ramification"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Infinity": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "Mathlib.NumberTheory.NumberField.Completion.InfinitePlace"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Padic": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Value",
+    "Mathlib.NumberTheory.Padics.Complex",
+    "Mathlib.NumberTheory.Padics.ProperSpace",
+    "Mathlib.NumberTheory.ClassNumber.Finite",
+    "Mathlib.NumberTheory.ClassNumber.AdmissibleAbs"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Product": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Padic",
+    "OAI.NumberTheory.Transcendence.Arith.Adelic.Defs",
+    "Mathlib.Algebra.FiniteSupport.Basic",
+    "Mathlib.NumberTheory.NumberField.ProductFormula"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Relative": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Approx",
+    "Mathlib.RingTheory.Norm.Transitivity"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.RelativeLemmas": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Relative",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product",
+    "Mathlib.RingTheory.DedekindDomain.Different"
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Value": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "Mathlib.RingTheory.Valuation.Integral"
+  ],
+  "OAI.NumberTheory.Transcendence.Basic": [
+    "Mathlib.Analysis.Complex.Polynomial.Basic",
+    "Mathlib.FieldTheory.AlgebraicClosure"
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.Gauss.Core": [
+    "Mathlib.RingTheory.Polynomial.GaussNorm",
+    "Mathlib.FieldTheory.RatFunc.AsPolynomial",
+    "Mathlib.Analysis.Normed.Field.Ultra",
+    "Mathlib.RingTheory.Valuation.ExtendToLocalization",
+    "Mathlib.Analysis.Normed.Ring.Lemmas"
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.RZ.Basic": [
+    "Mathlib.RingTheory.Valuation.ValuationSubring",
+    "OAI.NumberTheory.Transcendence.Geo.Spectral.Basic",
+    "Mathlib.RingTheory.Valuation.LocalSubring"
+  ],
+  "OAI.NumberTheory.Transcendence.Drive.AGL": [
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+    "Mathlib.Tactic.DeriveFintype"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.Displacement.EquivariantDerivation": [
+    "OAI.NumberTheory.Transcendence.Basic",
+    "OAI.NumberTheory.Transcendence.Exponential.Displacement.Witness",
+    "OAI.NumberTheory.Transcendence.Shared.FieldDerivation",
+    "Mathlib.RingTheory.AlgebraicIndependent.Transcendental"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.Displacement.Interpolation": [
+    "OAI.NumberTheory.Transcendence.Exponential.Displacement.EquivariantDerivation",
+    "OAI.NumberTheory.Transcendence.Fields.Automorphism",
+    "Mathlib.Algebra.AlgebraicCard",
+    "OAI.NumberTheory.Transcendence.Groups.MatrixField",
+    "Mathlib.LinearAlgebra.Vandermonde"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.Displacement.Witness": [
+    "Mathlib.Algebra.Algebra.Rat",
+    "Mathlib.Basic.Complex.Basic",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
+    "Mathlib.RingTheory.AlgebraicIndependent.Defs",
+    "Mathlib.RingTheory.Derivation.Basic",
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Fields.Automorphism": [
+    "OAI.NumberTheory.Transcendence.Fields.Core",
+    "Mathlib.RingTheory.AlgebraicIndependent.Adjoin"
+  ],
+  "OAI.NumberTheory.Transcendence.Fields.Core": [
+    "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+    "Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure"
+  ],
+  "OAI.NumberTheory.Transcendence.Fields.Disjoint": [
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler",
+    "Mathlib.FieldTheory.LinearDisjoint",
+    "OAI.NumberTheory.Transcendence.Shared.FieldDerivation"
+  ],
+  "OAI.NumberTheory.Transcendence.Fields.Kaehler": [
+    "OAI.NumberTheory.Transcendence.Fields.Core",
+    "Mathlib.RingTheory.Kaehler.Basic",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "OAI.NumberTheory.Transcendence.Shared.FieldDerivation"
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Spectral.Basic": [
+    "Mathlib.Topology.Spectral.Basic",
+    "Mathlib.Topology.Spectral.ConstructibleTopology"
+  ],
+  "OAI.NumberTheory.Transcendence.Groups.MatrixField": [
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Hermite": [
+    "Mathlib.Algebra.Polynomial.FieldDivision",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Basic": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Chain": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Basic",
+    "OAI.NumberTheory.Transcendence.MumfordTate.L.Tape"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Coords": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Factor",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Chain"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Defs": [
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Factor": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Basic",
+    "OAI.NumberTheory.Transcendence.Shared.Rank"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Defs",
+    "Mathlib.LinearAlgebra.PiTensorProduct.Basis",
+    "Mathlib.Algebra.Group.Pi.Units"
+  ],
+  "OAI.NumberTheory.Transcendence.MatrixApprox.Tensor": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker",
+    "OAI.NumberTheory.Transcendence.MatrixApprox.Coords",
+    "OAI.NumberTheory.Transcendence.Shared.KroneckerRank",
+    "Mathlib.Analysis.Normed.Group.Ultra"
+  ],
+  "OAI.NumberTheory.Transcendence.MumfordTate.L.Tape": [
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.RingTheory.PowerSeries.Basic",
+    "Mathlib.Data.Nat.Choose.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.PeriodRelations.Score.Basic": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Profile"
+  ],
+  "OAI.NumberTheory.Transcendence.PeriodRelations.Score.Sectors": [
+    "OAI.NumberTheory.Transcendence.PeriodRelations.Score.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.PolyAction.Coords": [
+    "OAI.NumberTheory.Transcendence.Shared.PolyAction.Coords"
+  ],
+  "OAI.NumberTheory.Transcendence.PolyAction.Defs": [
+    "OAI.NumberTheory.Transcendence.Shared.PolyAction.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.PolyAction.Span": [
+    "OAI.NumberTheory.Transcendence.PolyAction.Coords",
+    "Mathlib.SetTheory.Cardinal.Finite",
+    "Mathlib.LinearAlgebra.Basis.Defs",
+    "Mathlib.Combinatorics.Nullstellensatz",
+    "Mathlib.LinearAlgebra.Matrix.Dual",
+    "Mathlib.LinearAlgebra.Dual.Lemmas"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.CAT.Basic": [
+    "Mathlib.Topology.MetricSpace.Lipschitz",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Topology.UnitInterval",
+    "Mathlib.Topology.MetricSpace.Isometry",
+    "Mathlib.Topology.Algebra.Order.Field"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Amplification": [
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Basic",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Scaffold"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Basic": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic",
+    "OAI.NumberTheory.Transcendence.PeriodRelations.Score.Sectors"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Displacement": [
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Grid",
+    "OAI.NumberTheory.Transcendence.Schanuel.CAT.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Geodesic": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison",
+    "OAI.NumberTheory.Transcendence.Schanuel.CAT.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Grid": [
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Algebra.Order.BigOperators.Expect"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Plane": [
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Geodesic",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.Cube.Scaffold": [
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Displacement",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Plane"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Amplification": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Defect",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Comparison",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Boundary",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Boundary": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Comparison": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.UniformBounds",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Defect": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Expansion"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Existence": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Obstruction",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Basic",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Plane",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Amplification"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Expansion": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Sums"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.FiniteGeneration": [
+    "Mathlib.GroupTheory.Finiteness",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fintype.Option",
+    "Mathlib.Algebra.Order.Pi",
+    "Mathlib.Algebra.Order.Monoid.TypeTags"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Local": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Basic",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Obstruction": [
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Height",
+    "OAI.NumberTheory.Transcendence.PeriodRelations.Score.Sectors"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Plane": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Defect",
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Height",
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Laws",
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Operator"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Span",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Signs",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Sums"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Signs": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions",
+    "Mathlib.Analysis.InnerProductSpace.Basic",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Sums"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Span": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Local",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.UniformBounds": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Weights",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Composition"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Weights": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.FiniteGeneration",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Duality"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor",
+    "OAI.NumberTheory.Transcendence.Tensor.Price",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Profile",
+    "Mathlib.NumberTheory.NumberField.Basic",
+    "Mathlib.Algebra.Group.Pointwise.Set.BigOperators"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Composition": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Duality"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Duality": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Extension": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Labels"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Labels": [
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Mask": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Labels",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Signs"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Composition",
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Separation"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Square": [
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Mask",
+    "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Extension",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Spec",
+    "OAI.NumberTheory.Transcendence.Tensor.Dual.Separation",
+    "OAI.NumberTheory.Transcendence.Schanuel.Cube.Geodesic",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Width"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Algebra.Field.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.CompactSelection": [
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Defs": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Profile"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Eigenvector": [
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Height": [
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Move",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Move": [
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Operator": [
+    "OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Defs",
+    "Mathlib.Analysis.CStarAlgebra.Matrix"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.Batcher": [
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Order.MinMax",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Nat.Basic",
+    "Mathlib.Order.BooleanAlgebra.Basic",
+    "Mathlib.Algebra.BigOperators.Intervals",
+    "Mathlib.Data.Nat.Bitwise"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.Compound": [
+    "Mathlib.Data.Set.PowersetCard",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.FieldDerivation": [
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
+    "Mathlib.RingTheory.Algebraic.Defs",
+    "Mathlib.RingTheory.AlgebraicIndependent.Basic",
+    "Mathlib.RingTheory.Derivation.Basic",
+    "Mathlib.Algebra.TrivSqZeroExt.Ideal",
+    "Mathlib.RingTheory.Smooth.Field"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.GaussianAbsolute": [
+    "Mathlib.MeasureTheory.Integral.Gamma",
+    "Mathlib.Probability.Distributions.Gaussian.Real"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.KroneckerRank": [
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.LinearAlgebra.TensorProduct.Matrix",
+    "Mathlib.RingTheory.Flat.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.Matrix.BlockUnitriangular": [
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.RingTheory.Nilpotent.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.Matrix.UnitriangularGrowth": [
+    "OAI.NumberTheory.Transcendence.Shared.Matrix.BlockUnitriangular",
+    "Mathlib.Analysis.Normed.Ring.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient": [
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Algebra.MvPolynomial.Eval"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.CoeffsSubring": [
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Algebra.MvPolynomial.Monad"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse": [
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.Data.Nat.Choose.Bounds"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm": [
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Analysis.Normed.Unbundled.RingSeminorm"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Sum": [
+    "Mathlib.Algebra.MvPolynomial.Equiv",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.CoeffsSubring",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support": [
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Data.Finsupp.Weight"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.PolyAction.Coords": [
+    "OAI.NumberTheory.Transcendence.Shared.PolyAction.Defs",
+    "Mathlib.Algebra.MvPolynomial.Degrees",
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Data.Finsupp.Option",
+    "Mathlib.Data.Finsupp.Multiset",
+    "Mathlib.Data.Sym.Card"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.PolyAction.Defs": [
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient",
+    "Mathlib.Algebra.MvPolynomial.Basic",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Data.Matrix.Mul"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.PowerSpan": [
+    "OAI.NumberTheory.Transcendence.Shared.ZariskiCurve",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.Pi"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.Rank": [
+    "Mathlib.Data.Matrix.ColumnRowPartitioned",
+    "Mathlib.LinearAlgebra.Matrix.Rank"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Energy": [
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion",
+    "Mathlib.Analysis.SpecialFunctions.Log.Summable",
+    "Mathlib.Analysis.SpecialFunctions.Log.Base",
+    "Mathlib.Analysis.SumIntegralComparisons",
+    "Mathlib.MeasureTheory.Integral.IntegralEqImproper"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Extraction": [
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Kernel",
+    "Mathlib.Data.List.InsertIdx"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion": [
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.Data.Nat.Choose.Vandermonde",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.Algebra.Polynomial.Laurent",
+    "OAI.NumberTheory.Transcendence.Shared.Compound"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Kernel": [
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Wick",
+    "Mathlib.RingTheory.PowerSeries.WellKnown",
+    "Mathlib.Order.Filter.Finite",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Rigidity": [
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Calculus.FDeriv.Norm",
+    "Mathlib.Analysis.Calculus.LineDeriv.Basic",
+    "Mathlib.Analysis.Calculus.Rademacher",
+    "Mathlib.Analysis.Convex.Combination",
+    "Mathlib.Analysis.Convex.Mul",
+    "Mathlib.Analysis.InnerProductSpace.Dual",
+    "Mathlib.Analysis.InnerProductSpace.OfNorm",
+    "Mathlib.Analysis.LocallyConvex.Separation",
+    "Mathlib.Analysis.Normed.Module.Convex",
+    "Mathlib.Analysis.Normed.Module.DoubleDual",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Sector": [
+    "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+    "Mathlib.Analysis.Normed.Module.Basic",
+    "Mathlib.Analysis.Convex.Topology",
+    "Mathlib.Algebra.Order.Algebra",
+    "Mathlib.Analysis.Normed.Group.Basic",
+    "Mathlib.Data.EReal.Operations",
+    "Mathlib.Topology.Algebra.InfiniteSum.Order",
+    "Mathlib.Topology.MetricSpace.Bounded"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Wick": [
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.TensorPower": [
+    "OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker"
+  ],
+  "OAI.NumberTheory.Transcendence.Shared.ZariskiCurve": [
+    "Mathlib.RingTheory.Nullstellensatz",
+    "Mathlib.Topology.Algebra.MvPolynomial",
+    "Mathlib.Algebra.MvPolynomial.Polynomial",
+    "Mathlib.Algebra.MvPolynomial.Funext"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore",
+    "Lean.Elab.Tactic.ElabTerm"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Clip": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL": [
+    "Mathlib.SetTheory.Cardinal.NatCard",
+    "Mathlib.Basic.Finite.Prod",
+    "Mathlib.Basic.Finite.Sum",
+    "Mathlib.Basic.Finite.Sigma",
+    "Mathlib.Data.Int.Bitwise",
+    "Mathlib.Data.Nat.Log"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLGrid": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLRealize",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Tactic.FinCases"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLift": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLRealize": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic",
+    "Mathlib.Data.Fin.Tuple.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map",
+    "Mathlib.Algebra.Field.Rat",
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.Module.Pi",
+    "Mathlib.Algebra.Module.LinearMap.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Tactic.Ring"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskCable": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskEuler": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskPanel": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskEuler"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskRouting": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.LinearAlgebra.Dimension.Constructions"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskWindow": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarExpand": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReset",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Clip",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk",
+    "Mathlib.Basic.Real.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarProject": [
+    "Mathlib.Data.Set.Finite.Range",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchLocal"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReplace": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarZipper",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReset": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReplace",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec",
+    "Mathlib.Data.Int.Interval"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket": [
+    "Mathlib.Basic.Finite.Sigma",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map",
+    "Mathlib.Data.Multiset.Fintype"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarExpand",
+    "Mathlib.Order.Filter.AtTopBot.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarZipper": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskWindow",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarProject"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic",
+    "Mathlib.Data.Prod.Lex",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host",
+    "OAI.NumberTheory.Transcendence.Shared.Batcher",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostPacket": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLift",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostSimulate": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostVerify",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Jobs",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostVerify": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostPacket",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskCable",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Jobs": [
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Data.Fin.Tuple.Sort",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Basic.Finite.Sigma",
+    "Mathlib.Data.Fintype.BigOperators"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map": [
+    "Mathlib.SetTheory.Cardinal.NatCard",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Algebra.Ring.Fin"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near": [
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCrossing": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Data.Fintype.Basic",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Order.Filter.AtTopBot.Defs"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCut": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchDecoder",
+    "Mathlib.Combinatorics.Additive.Dissociation",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Tactic.Linarith"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchDecoder": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchNetwork",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic",
+    "Mathlib.Basic.Finite.Sum",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchFinish": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchInitial",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchStraighten"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchInitial": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchPolygon"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchLocal": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map",
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchNetwork": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchPolygon": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCut"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchLocal",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCrossing"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchStraighten": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchUncross",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Order.Filter.AtTopBot.Archimedean"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchUncross": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchPolygon",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseA": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseAWeave",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoomHost",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLGrid",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoom",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskCable"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoom": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SocketCharge",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoomHost": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseASpeed",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseASpeed": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoom",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseAWeave": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBOutput": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBRows",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupCalculus",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBProfile": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Jobs",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLift",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Order.Hom.Set",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBRows": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBSlabs",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SocketCharge"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBSlabs": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBProfile",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupCalculus",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLGrid",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound",
+    "Mathlib.Tactic.NormNum"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale": [
+    "Mathlib.Algebra.Order.Ring.Nat",
+    "Mathlib.Data.Nat.Log"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorProgress"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorConstruction": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorRound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorDecision": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorProgress"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorFast": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorConstruction",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded",
+    "Mathlib.Algebra.BigOperators.Fin"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorMeso": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorFast",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorNumeric": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorProgress": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorRound": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorDecision",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree": [
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Data.Finset.Max",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SocketCharge": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.SetTheory.Cardinal.Finite",
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupCalculus": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast": [
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Dual.Separation": [
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Transfer",
+    "OAI.NumberTheory.Transcendence.Basic",
+    "Mathlib.NumberTheory.NumberField.House"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Dual.Symmetric": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Sums",
+    "OAI.NumberTheory.Transcendence.Shared.PowerSpan",
+    "Mathlib.Algebra.MvPolynomial.Funext",
+    "Mathlib.LinearAlgebra.Dual.Lemmas"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Flat.Defs": [
+    "OAI.NumberTheory.Transcendence.Tensor.SensorTwo.FlatSpec",
+    "Mathlib.Probability.Distributions.Gaussian.Multivariate"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Defs",
+    "OAI.NumberTheory.Transcendence.Shared.GaussianAbsolute"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Flat.Mask": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Width",
+    "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Flat.Profile": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Sums"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Flat.Upgrade": [
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Profile",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Mask",
+    "OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Spec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Layout": [
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.Ring.Defs",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Fintype.Prod"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Layout.Basic": [
+    "Mathlib.Basic.Finite.Prod",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout",
+    "Mathlib.Data.Set.Finite.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions": [
+    "Mathlib.Data.Fintype.BigOperators",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Price": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.SpecialFunctions.Log.Base"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Price.Basic": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price",
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Price.Power": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Basic"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Price.Sums": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Power"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Price.Width": [
+    "OAI.NumberTheory.Transcendence.Tensor.Dual.Symmetric"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifierSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Spec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifyPrice": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.TablePush",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Routes"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.Final": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Width",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.TargetPrice",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Grid",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifyPrice"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.Grid": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Labels"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.Labels": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Routes"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.Routes": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Basic",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifierSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.Spec": [
+    "OAI.NumberTheory.Transcendence.Tensor.Price"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.Table": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.TablePush": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Table",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifierSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Robust.TargetPrice": [
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.Spec",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Width"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.SensorTwo.FlatSpec": [
+    "OAI.NumberTheory.Transcendence.Tensor.SensorTwo.Spec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.SensorTwo.Spec": [
+    "Mathlib.Tactic.DeriveFintype",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "Mathlib.Algebra.MvPolynomial.Degrees",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "OAI.NumberTheory.Transcendence.Arith.Adelic.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.Price"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Block": [
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Laws",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Crossing": [
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice",
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCrossing",
+    "OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec",
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Block"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Laws": [
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Trajectory",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Sums"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Object": [
+    "OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions",
+    "Mathlib.Analysis.Complex.Basic",
+    "Mathlib.Data.Fintype.BigOperators"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Separation": [
+    "Mathlib.Topology.Algebra.Ring.Real",
+    "Mathlib.Order.Zorn"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Simulation": [
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Object",
+    "Mathlib.NumberTheory.Zsqrtd.GaussianInt"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.Tropical.Trajectory": [
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Separation",
+    "OAI.NumberTheory.Transcendence.Tensor.Tropical.Simulation"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison": [
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Realize",
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Rigidity"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing": [
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice",
+    "OAI.NumberTheory.Transcendence.Tensor.Price.Basic",
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Extraction",
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Energy"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs": [
+    "Mathlib.Analysis.InnerProductSpace.PiL2"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Kirsz": [
+    "Mathlib.Analysis.Normed.Affine.AddTorsor",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison",
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Realize"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice": [
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs",
+    "OAI.NumberTheory.Transcendence.Tensor.Price"
+  ],
+  "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Realize": [
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs",
+    "OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Sector"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.BoundedDegree": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.HeightCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Basic",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.WitnessExistence",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.LocalCost",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.ConjugateSequences": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.MarkedPrimes",
+    "OAI.NumberTheory.Vojta.Geometry.Ultrafield.Basic",
+    "Mathlib.RingTheory.EssentialFiniteness",
+    "Mathlib.Algebra.Ring.Action.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.ConjugateTensor": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.TangentExtension",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.LinearAlgebra.Determinant",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.EtaleOrbits": [
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Algebra.Polynomial.Derivative",
+    "Mathlib.Algebra.Polynomial.AlgebraMap",
+    "Mathlib.Algebra.Polynomial.GroupRingAction",
+    "Mathlib.Algebra.Polynomial.Eval.Subring",
+    "OAI.NumberTheory.Transcendence.Deep.Gauss.Core",
+    "Mathlib.RingTheory.Valuation.ValuationSubring"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.GaloisUltraproduct": [
+    "Mathlib.FieldTheory.Galois.Basic",
+    "Mathlib.NumberTheory.NumberField.Basic",
+    "OAI.NumberTheory.Vojta.Geometry.Ultrafield.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Roots",
+    "Mathlib.FieldTheory.Normal.Closure"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.GlobalCost": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.ConjugateSequences",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.Ramification",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Density",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.HeightCriterion": [
+    "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.LocalCost": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.GlobalCost",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.ConjugateTensor",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.LocalDeterminant",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.EtaleOrbits"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.LocalDeterminant": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Algebra.Polynomial.Derivative",
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+    "Mathlib.RingTheory.Derivation.MapCoeffs",
+    "OAI.NumberTheory.Transcendence.Deep.Gauss.Core",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.FieldTower",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.UnitCriterion"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.MarkedPrimes": [
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Budget",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.Ramification": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.HeightCriterion",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Value",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Approx",
+    "Mathlib.NumberTheory.NumberField.Discriminant.Different"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.WitnessExistence": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.ConjugateSequences",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.HeightCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.GaloisUltraproduct",
+    "OAI.NumberTheory.Vojta.Geometry.Ultrafield.BoundedHeight",
+    "Mathlib.FieldTheory.Fixed",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Basic": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianControl",
+    "OAI.NumberTheory.Vojta.Geometry.Ultrafield.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Construction": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Basic",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Density",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Places",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Budget"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Density": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Jacobian": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Basic",
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Density",
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Construction",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Places": [
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticLimit.Basic",
+    "Mathlib.Topology.Compactification.StoneCech",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "OAI.MeasureTheory.WeakLimit"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Boundary.AuxiliaryCoordinates": [
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.ChartBounds",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int",
+    "Mathlib.Algebra.AlgebraicCard"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Boundary.ChartBounds": [
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Product",
+    "OAI.NumberTheory.ABC.HeightBounds"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Boundary.IntegralBound": [
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.ChartBounds",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerCriterion",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler",
+    "OAI.NumberTheory.Transcendence.Exponential.Displacement.Interpolation"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian": [
+    "Mathlib.Order.Filter.FilterProduct",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Boundary.TruncatedCosts": [
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.LogarithmicJacobian",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.IntegralBound",
+    "OAI.NumberTheory.Vojta.Geometry.Boundary.AuxiliaryCoordinates",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler",
+    "OAI.NumberTheory.Transcendence.Shared.FieldDerivation"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Foliation.Algebraicity": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.AdelicMetric",
+    "Mathlib.RingTheory.AlgebraicIndependent.Basic",
+    "Mathlib.RingTheory.Derivation.Lie"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Foliation.AlgebraicityCriterion": [
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.UnitBall",
+    "OAI.NumberTheory.Transcendence.Shared.FieldDerivation",
+    "OAI.NumberTheory.Transcendence.Fields.Disjoint"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Foliation.MultilinearTarget": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.MultilinearForms",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.Admissibility",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Foliation.SlopeTransfer": [
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.AlgebraicityCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.MultilinearTarget",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.Admissibility",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.PositivePart"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Foliation.UnitBall": [
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Algebraicity"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian": [
+    "Mathlib.FieldTheory.IntermediateField.Basic",
+    "Mathlib.RingTheory.Derivation.Lie",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Defs",
+    "Mathlib.LinearAlgebra.Dual.Lemmas"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.LeviInvariant": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.OptimalWeight",
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.Separation",
+    "Mathlib.Algebra.Group.Pi.Units"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.Matrices": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorInvariants",
+    "OAI.LinearAlgebra.GeneralLinear.Bruhat"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.OptimalWeight": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.StatePolytope",
+    "Mathlib.Data.Fin.Tuple.Sort",
+    "Mathlib.RingTheory.Trace.Basic",
+    "Mathlib.RingTheory.Jacobson.Ring",
+    "OAI.LinearAlgebra.GeneralLinear.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.Separation": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCoordinates",
+    "Mathlib.RingTheory.Valuation.LocalSubring",
+    "Mathlib.LinearAlgebra.BilinearForm.Orthogonal"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.StatePolytope": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCoordinates",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.InnerProductSpace.Projection.Minimal",
+    "Mathlib.Analysis.Convex.Topology"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCertificate": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorInvariants",
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.LeviInvariant",
+    "Mathlib.Algebra.MvPolynomial.Funext"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorCoordinates": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.Matrices",
+    "OAI.NumberTheory.Transcendence.Shared.TensorPower"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorInvariants": [
+    "Mathlib.RingTheory.Valuation.ValuationSubring",
+    "Mathlib.LinearAlgebra.Determinant",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Basic.Real.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.AmbientBound": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.JacobianPolynomial",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.WittRetraction",
+    "OAI.NumberTheory.ABC.Witt.Basic",
+    "OAI.NumberTheory.ABC.Witt.Bounds",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.DigitScales": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionCriterion",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.ExceptionalPolynomial": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionCriterion",
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst",
+    "OAI.NumberTheory.ABC.Zero.Main",
+    "OAI.NumberTheory.ABC.Rational.Evaluation",
+    "Mathlib.RingTheory.MvPolynomial.Localization"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.FiniteObstruction": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.DigitScales",
+    "OAI.NumberTheory.ABC.Obstruction",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.PowerSplitting",
+    "OAI.NumberTheory.ABC.Rational.ProbesDimensions",
+    "OAI.NumberTheory.Transcendence.PolyAction.Coords"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerBound": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerCriterion",
+    "OAI.NumberTheory.ABC.FiniteObstruction",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.LongJets",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCoordinates",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.RationalChart",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionBound",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.AmbientBound"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerCriterion": [
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NF"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerProbes": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.DigitScales",
+    "OAI.NumberTheory.Transcendence.PolyAction.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.ABC.Residual.HassePower"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionBound": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionCriterion",
+    "OAI.NumberTheory.ABC.Obstruction",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.FiniteObstruction",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.ExceptionalPolynomial",
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerProbes",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws",
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support",
+    "OAI.NumberTheory.ABC.Rational.SignedDigits",
+    "OAI.NumberTheory.ABC.Witt.Expand",
+    "OAI.NumberTheory.ABC.Witt.JetBasic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.ObstructionCriterion": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.NF",
+    "OAI.NumberTheory.ABC.Witt.Defs"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.PowerSplitting": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerProbes",
+    "OAI.NumberTheory.ABC.Certificate",
+    "OAI.NumberTheory.ABC.Split.DisplacementEncoding",
+    "OAI.NumberTheory.ABC.Split.Pairing",
+    "OAI.NumberTheory.ABC.Witt.JetInverse",
+    "OAI.NumberTheory.ABC.Witt.TranslateBounds"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Jacobian.WittRetraction": [
+    "OAI.NumberTheory.ABC.Witt.Defs",
+    "Mathlib.Algebra.Order.Floor.Semiring",
+    "Mathlib.Data.ZMod.Basic",
+    "OAI.NumberTheory.ABC.Witt.TranslateBounds",
+    "OAI.NumberTheory.ABC.Witt.JetInverse",
+    "OAI.NumberTheory.ABC.Witt.Expand",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.BoxComparison": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.MonomialCosts",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.CoefficientSpaces": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.Deviation": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.DimensionEstimate": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.UniformConcentration",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.Deviation",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.BoxComparison",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.CoefficientSpaces",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.ExponentialMoment": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.Deviation"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.LongJets": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.UniformConcentration",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.SimplexConcentration",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.DimensionEstimate"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.MonomialCosts": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials",
+    "Mathlib.RingTheory.Finiteness.Subalgebra"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.SimplexConcentration": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.Deviation",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.ExponentialMoment",
+    "Mathlib.Analysis.PSeries",
+    "Mathlib.Analysis.Convex.SpecificFunctions.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials": [
+    "Mathlib.Algebra.Algebra.Operations",
+    "Mathlib.Algebra.MvPolynomial.Basic",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.JetCounting.UniformConcentration": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials",
+    "Mathlib.LinearAlgebra.Dimension.Finrank"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic": [
+    "Mathlib.RingTheory.Kaehler.Basic",
+    "Mathlib.RingTheory.Valuation.ValuationSubring"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Elimination": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.FieldTower",
+    "Mathlib.FieldTheory.IsAlgClosed.Basic",
+    "Mathlib.Algebra.BigOperators.Field"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LogDifferential.FieldTower": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Isometry": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Elimination",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.UnitCriterion",
+    "OAI.NumberTheory.Transcendence.Deep.RZ.Basic",
+    "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LogDifferential.TangentExtension": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.FieldTower"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LogDifferential.UnitCriterion": [
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic",
+    "Mathlib.Algebra.Category.Grp.Injective"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.AdelicMetric": [
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.LinearAlgebra.Determinant"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.Admissibility": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.QuotientSeminorm"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.Determinant": [
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.AdelicMetric",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Det"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianControl": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.AdelicMetric",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic",
+    "Mathlib.RingTheory.AlgebraicIndependent.Basic",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianEnvelope": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianControl",
+    "OAI.NumberTheory.Transcendence.Deep.Gauss.Core",
+    "OAI.NumberTheory.Vojta.Geometry.LogDifferential.UnitCriterion",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Det"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.MultilinearForms": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.AdelicMetric"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.PositivePart": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.Admissibility"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.QuotientSeminorm": [
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Exact",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.Determinant"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TangentMetric": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianEnvelope",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.Admissibility",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Algebraicity",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TangentSlopeBound": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentSlopeCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Algebraicity",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentMetric",
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Pivot",
+    "OAI.NumberTheory.Transcendence.Fields.Kaehler"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TangentSlopeCriterion": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianControl"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorBound": [
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorInvariants",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TensorReduction",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TensorSlopeBound",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentSlopeBound"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorCriterion": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.JacobianControl"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TensorReduction": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentTensorCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.MultilinearForms",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Algebraicity",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.TangentSlopeCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.SlopeTransfer",
+    "Mathlib.Algebra.CharP.Algebra"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Slope.TensorSlopeBound": [
+    "OAI.NumberTheory.Vojta.Geometry.Slope.MultilinearForms",
+    "OAI.NumberTheory.Vojta.Geometry.InvariantTheory.TensorInvariants",
+    "OAI.NumberTheory.Vojta.Geometry.Slope.Admissibility"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Ultrafield.Basic": [
+    "Mathlib.Order.Filter.Germ.Basic",
+    "Mathlib.Order.Filter.Ultrafilter.Defs",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.RingTheory.Congruence.Hom",
+    "Mathlib.Algebra.Field.IsField"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Ultrafield.BoundedHeight": [
+    "OAI.NumberTheory.Vojta.Geometry.Ultrafield.Basic",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs",
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittDifferential": [
+    "OAI.NumberTheory.ABC.Witt.Basic",
+    "Mathlib.Algebra.MvPolynomial.PDeriv"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.ChartModels": [
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.JacobianPolynomial",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.MonomialCosts",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ElementaryMatrices"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.ElementaryMatrices": [
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCriterion"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.Filtration": [
+    "OAI.NumberTheory.ABC.Witt.Basic",
+    "OAI.NumberTheory.ABC.Witt.Weight",
+    "OAI.NumberTheory.Vojta.Geometry.WittDifferential"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCoordinates": [
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.UnipotentSubstitution",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.SlotEnergy"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCriterion": [
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.TypicalMonomials",
+    "OAI.NumberTheory.ABC.Witt.Vec",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.LinearAlgebra.Matrix.Transvection"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.JacobianPolynomial": [
+    "OAI.NumberTheory.Vojta.Geometry.Jacobian.IntegerCriterion",
+    "OAI.NumberTheory.ABC.Witt.Defs"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.RationalChart": [
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.UniversalIdentity",
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.SlotEnergy": [
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.Filtration",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "OAI.NumberTheory.Vojta.Geometry.WittDifferential"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.UnipotentSubstitution": [
+    "OAI.NumberTheory.ABC.Witt.WeightsSubst",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.Filtration",
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ImplicitCriterion",
+    "OAI.NumberTheory.Vojta.Geometry.JetCounting.MonomialCosts"
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.WittTransition.UniversalIdentity": [
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.ChartModels",
+    "OAI.NumberTheory.ABC.Witt.Basic"
+  ],
+  "OAI.RingTheory.AdditivePolynomial": [
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.CharP.Frobenius",
+    "Mathlib.Data.Nat.Choose.Lucas"
+  ],
+  "OperatorStage": [
+    "LogFrame"
+  ],
+  "PrimeCover": [
+    "CoverScale"
+  ],
+  "PrimePlace": [
+    "ChartDet",
+    "OAI.NumberTheory.Transcendence.Arith.Place.Padic"
+  ],
+  "Problem": [
+    "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+  ],
+  "RecoveryLayer": [
+    "JetSystem"
+  ],
+  "RepChart": [
+    "Representatives",
+    "ChartPayment"
+  ],
+  "Representatives": [
+    "OperatorStage"
+  ],
+  "Review": [
+    "Problem",
+    "Answer"
+  ],
+  "RowFlag": [
+    "GreedyBasis"
+  ],
+  "RowHeight": [
+    "FreshRows",
+    "Mathlib.Algebra.GCDMonoid.FinsetLemmas"
+  ],
+  "RowRecovery": [
+    "RecoveryLayer"
+  ],
+  "Scene": [
+    "FlagChart",
+    "MaskBudget",
+    "RowHeight"
+  ],
+  "SharedCharge": [
+    "ArithmeticBound"
+  ],
+  "ShortJets": [
+    "RowFlag",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "OAI.NumberTheory.Vojta.Geometry.Foliation.Wronskian"
+  ],
+  "V9": [
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Finset.Image",
+    "Mathlib.Data.Finset.Lattice.Fold",
+    "Mathlib.Data.Finsupp.Basic",
+    "Mathlib.Data.Finsupp.Pointwise",
+    "Mathlib.Data.Nat.Factorization.Basic",
+    "Mathlib.Data.Rat.Cast.Order",
+    "Mathlib.Analysis.SpecialFunctions.Log.Base",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+    "Mathlib.NumberTheory.Padics.PadicVal.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+    "Mathlib.Analysis.Complex.ExponentialBounds",
+    "Mathlib.Analysis.MeanInequalities",
+    "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+    "Mathlib.Analysis.Calculus.Deriv.Pow",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.FreeModule.PID",
+    "Mathlib.LinearAlgebra.Dimension.Free",
+    "Mathlib.Algebra.Group.Pointwise.Finset.Basic"
+  ]
+}
